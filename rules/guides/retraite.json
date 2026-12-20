@@ -25,7 +25,7 @@
     { "id": "suivi", "titre": "Suis ton dossier caisse par caisse", "quand": "Après la demande",
       "detail": "Chaque caisse traite sa partie et peut demander des pièces : réponds vite. Si ton dossier était complet 4 mois avant la date de départ et que la décision tarde, l'Assurance retraite doit te verser une pension provisoire : demande-la." },
     { "id": "notification", "titre": "Vérifie chaque notification", "quand": "À réception",
-      "detail": "Compare le nombre de trimestres, le salaire annuel moyen et le taux avec ton relevé. Scanne la notification dans Courrier clair pour qu'on te l'explique." },
+      "detail": "Compare le nombre de trimestres, le salaire annuel moyen et le taux avec ton relevé. Scanne la notification dans Courrier sans tracas pour qu'on te l'explique." },
     { "id": "recours", "titre": "Conteste si c'est faux", "quand": "Dans les 2 mois en général",
       "detail": "Écris à la Commission de recours amiable (CRA) de la caisse, dans le délai indiqué sur la notification. Ensuite : médiateur de la caisse, puis pôle social du tribunal judiciaire. Une erreur de carrière peut aussi être corrigée après le départ." }
   ],
