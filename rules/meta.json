@@ -1,0 +1,84 @@
+{
+  "version": "2026.12.4",
+  "mise_a_jour": "2026-12-20",
+  "nouveautes": [
+    "Plus de 70 types de courriers reconnus, dont huissier, MDPH, préfecture, tribunal, Crous",
+    "Chaque date et chaque montant est montré avec la phrase du courrier, pour vérifier",
+    "« Si tu ne fais rien », bon à savoir, aides possibles et liens officiels",
+    "100 % gratuit : tout est analysé sur ton iPhone"
+  ],
+  "organismes": [
+    {
+      "id": "caf",
+      "nom": "CAF",
+      "sous_titre": "APL, RSA, prime d'activité",
+      "symbole": "figure.2.and.child.holdinghands",
+      "couleur": "#14B8A6",
+      "site": "https://www.caf.fr"
+    },
+    {
+      "id": "impots",
+      "nom": "Impôts",
+      "sous_titre": "Revenu, taxe foncière",
+      "symbole": "building.columns.fill",
+      "couleur": "#6366F1",
+      "site": "https://www.impots.gouv.fr"
+    },
+    {
+      "id": "urssaf",
+      "nom": "URSSAF",
+      "sous_titre": "Cotisations, auto-entrepreneur",
+      "symbole": "briefcase.fill",
+      "couleur": "#F59E0B",
+      "site": "https://www.urssaf.fr"
+    },
+    {
+      "id": "cpam",
+      "nom": "Assurance maladie",
+      "sous_titre": "CPAM, ameli, remboursements",
+      "symbole": "cross.case.fill",
+      "couleur": "#10B981",
+      "site": "https://www.ameli.fr"
+    },
+    {
+      "id": "france_travail",
+      "nom": "France Travail",
+      "sous_titre": "Chômage, convocations",
+      "symbole": "person.badge.clock.fill",
+      "couleur": "#3B82F6",
+      "site": "https://www.francetravail.fr"
+    },
+    {
+      "id": "antai",
+      "nom": "Amendes",
+      "sous_titre": "ANTAI, radars, stationnement",
+      "symbole": "car.fill",
+      "couleur": "#EF4444",
+      "site": "https://www.antai.gouv.fr"
+    },
+    {
+      "id": "ants",
+      "nom": "ANTS",
+      "sous_titre": "Permis, carte grise, papiers",
+      "symbole": "person.text.rectangle.fill",
+      "couleur": "#8B5CF6",
+      "site": "https://ants.gouv.fr"
+    },
+    {
+      "id": "retraite",
+      "nom": "Retraite",
+      "sous_titre": "Carsat, Agirc-Arrco",
+      "symbole": "figure.walk",
+      "couleur": "#EC4899",
+      "site": "https://www.info-retraite.fr"
+    },
+    {
+      "id": "autre",
+      "nom": "Autre",
+      "sous_titre": "Tout autre courrier",
+      "symbole": "envelope.fill",
+      "couleur": "#64748B",
+      "site": "https://www.service-public.fr"
+    }
+  ]
+}

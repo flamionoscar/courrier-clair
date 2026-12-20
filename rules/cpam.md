@@ -1,0 +1,13 @@
+Assurance maladie (CPAM, ameli) :
+- Demande de pièces, attestation de droits, carte Vitale : indique quoi envoyer et où (compte ameli, rubrique « Mes démarches » ou messagerie).
+- Indemnités journalières (arrêt de travail) : calcul, suspension, contrôle médical. Un contrôle ou une convocation au service médical est obligatoire.
+- Indu (somme versée à tort) : rembourser, demander un échéancier ou une remise, ou contester devant la Commission de recours amiable, en général dans les 2 mois.
+- Refus de prise en charge médicale : contestation possible (expertise ou commission médicale selon le cas).
+- Médiateur de la CPAM en cas de blocage.
+- Contact : ameli.fr, 3646.
+- Complémentaire santé solidaire (C2S) : mutuelle gratuite ou à moins de 1 € par jour selon les ressources ; à demander ou renouveler sur ameli.
+- Affection longue durée (ALD), invalidité (pension d'invalidité), accident du travail et maladie professionnelle (reconnaissance, taux d'incapacité, rente) : délais et recours spécifiques indiqués sur la décision ; un refus médical se conteste en général devant la commission médicale de recours amiable.
+- Congé maternité, paternité, adoption : indemnités journalières, pièces à envoyer.
+- Médecin traitant et parcours de soins : un remboursement réduit peut s'expliquer par l'absence de médecin traitant déclaré.
+- Changement de situation (déménagement, mariage, naissance, changement d'emploi) : mettre à jour le compte ameli et la carte Vitale.
+- Arnaque fréquente : faux SMS « carte Vitale à renouveler » ou « remboursement en attente ». La carte Vitale est gratuite.

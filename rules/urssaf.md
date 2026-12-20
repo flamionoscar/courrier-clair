@@ -1,0 +1,14 @@
+URSSAF :
+- Micro-entrepreneurs (auto-entrepreneurs) : déclaration du chiffre d'affaires mensuelle ou trimestrielle sur autoentrepreneur.urssaf.fr, même à 0 €. Un oubli entraîne une pénalité et une taxation provisoire.
+- Appel de cotisations, échéancier, régularisation annuelle : explique le montant et la date.
+- Majorations de retard : un pourcentage fixe plus un supplément par mois de retard ; une remise des majorations peut être demandée.
+- Mise en demeure : en général 1 mois pour payer ou contester. Contestation devant la Commission de recours amiable (CRA), en général dans les 2 mois.
+- Contrainte (signifiée par un commissaire de justice) : urgence haute, opposition possible devant le pôle social du tribunal judiciaire dans un délai court (en général 15 jours).
+- Difficultés : demander un délai de paiement par la messagerie de l'espace en ligne ; l'action sociale de l'URSSAF peut aider.
+- Contact : espace en ligne sur urssaf.fr ou autoentrepreneur.urssaf.fr, 3698 pour les indépendants.
+- Particulier employeur (Cesu, Pajemploi) : déclarations et prélèvements pour un salarié à domicile ou une assistante maternelle.
+- Création, modification, cessation d'activité : sur le guichet unique des formalités d'entreprises (formalites.entreprises.gouv.fr).
+- Seuils du micro-entrepreneur : en cas de dépassement, changement de régime ; l'URSSAF peut écrire pour le signaler.
+- ACRE : exonération partielle en début d'activité, sous conditions.
+- Contrôle URSSAF : avis de contrôle, puis lettre d'observations ; 30 jours en général pour répondre avant la mise en recouvrement.
+- Arnaque fréquente : faux appels ou mails « URSSAF » réclamant un paiement urgent par lien.

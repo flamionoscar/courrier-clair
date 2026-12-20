@@ -1,0 +1,12 @@
+France Travail (ex-Pôle emploi) :
+- Convocation : rendez-vous obligatoire ; une absence sans motif peut entraîner une radiation et la suppression des allocations. Urgence haute.
+- Actualisation mensuelle : obligatoire chaque mois, sinon les allocations s'arrêtent.
+- Notification d'allocation (ARE) : montant journalier, durée, date de début.
+- Trop-perçu : rembourser, demander un échéancier ou une remise, ou contester par écrit ; le médiateur régional de France Travail peut intervenir.
+- Contact : espace personnel sur francetravail.fr, 3949.
+- Inscription et contrat d'engagement : un plan d'action est fixé avec le conseiller ; le non-respect peut entraîner une suspension ou une suppression des allocations.
+- Contrôle de la recherche d'emploi : demande de justificatifs de démarches ; répondre dans le délai indiqué.
+- Rechargement et reprise d'activité : les jours travaillés se déclarent lors de l'actualisation ; le cumul allocation et salaire est possible sous conditions.
+- Allocation de solidarité spécifique (ASS) après la fin des droits, sous conditions ; formation (AREF).
+- Radiation : recours gracieux auprès de l'agence, puis médiateur régional ; délai indiqué sur la lettre.
+- Arnaque fréquente : faux SMS « mettez à jour vos informations pour continuer à recevoir vos allocations ».

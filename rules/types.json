@@ -1,0 +1,3244 @@
+{
+ "version": "2026.12.4",
+ "modeles": {
+  "contestation": {
+   "objet": "Contestation – {{TYPE}} du {{DATE_COURRIER}}",
+   "corps": "Madame, Monsieur,\n\nJe conteste la décision du {{DATE_COURRIER}} ({{TYPE}}){{MONTANT_PHRASE}}, référence [NUMÉRO DE DOSSIER].\n\nEn effet, [EXPLIQUE ICI POURQUOI TU N'ES PAS D'ACCORD].\n\nJe vous joins [PIÈCES JUSTIFICATIVES] et vous remercie de bien vouloir réexaminer mon dossier.\n\nVeuillez agréer, Madame, Monsieur, mes salutations distinguées.\n\n[PRÉNOM NOM]"
+  },
+  "delai": {
+   "objet": "Demande de délai de paiement – {{TYPE}}",
+   "corps": "Madame, Monsieur,\n\nJ'ai bien reçu votre courrier du {{DATE_COURRIER}} ({{TYPE}}){{MONTANT_PHRASE}}.\n\nEn raison de [EXPLIQUE TA SITUATION], je ne suis pas en mesure de régler cette somme en une fois. Je sollicite un paiement en [NOMBRE] mensualités de [MONTANT] €.\n\nJe vous remercie par avance de l'attention portée à ma demande.\n\n[PRÉNOM NOM]\n[RÉFÉRENCE DU DOSSIER]"
+  },
+  "remise": {
+   "objet": "Demande de remise gracieuse – {{TYPE}}",
+   "corps": "Madame, Monsieur,\n\nSuite à votre courrier du {{DATE_COURRIER}} ({{TYPE}}){{MONTANT_PHRASE}}, je sollicite une remise gracieuse.\n\nMa situation est la suivante : [REVENUS, CHARGES, ÉVÉNEMENT PARTICULIER]. Il s'agit de [MON PREMIER RETARD / UNE ERREUR DE BONNE FOI].\n\nJe vous joins [JUSTIFICATIFS] et vous remercie de votre compréhension.\n\n[PRÉNOM NOM]\n[RÉFÉRENCE DU DOSSIER]"
+  },
+  "pieces": {
+   "objet": "Envoi des pièces demandées – {{TYPE}}",
+   "corps": "Madame, Monsieur,\n\nSuite à votre courrier du {{DATE_COURRIER}}, veuillez trouver ci-joint les documents demandés :\n- [DOCUMENT 1]\n- [DOCUMENT 2]\n\nJe reste à votre disposition pour tout complément.\n\n[PRÉNOM NOM]\n[RÉFÉRENCE DU DOSSIER]"
+  },
+  "report": {
+   "objet": "Demande de report de rendez-vous",
+   "corps": "Madame, Monsieur,\n\nJ'ai bien reçu votre convocation du {{DATE_COURRIER}}. Je ne pourrai malheureusement pas m'y rendre pour le motif suivant : [MOTIF, AVEC JUSTIFICATIF SI POSSIBLE].\n\nJe vous remercie de bien vouloir me proposer un nouveau rendez-vous.\n\n[PRÉNOM NOM]\n[IDENTIFIANT]"
+  }
+ },
+ "types": [
+  {
+   "id": "caf_indu",
+   "organisme": "caf",
+   "nom": "Notification d'indu (trop-perçu)",
+   "mots_cles": [
+    "indu",
+    "trop-perçu",
+    "trop perçu",
+    "versé à tort",
+    "versés à tort",
+    "montant à rembourser",
+    "récupéré par retenues"
+   ],
+   "urgence": "haute",
+   "resume": "La CAF estime t'avoir versé trop d'argent et te demande de le rembourser.",
+   "echeance": "Dernier jour pour contester ou choisir comment rembourser",
+   "actions": [
+    {
+     "titre": "Vérifie le calcul",
+     "detail": "Compare les ressources prises en compte avec tes vrais revenus de la période, dans Mon Compte sur caf.fr."
+    },
+    {
+     "titre": "Choisis comment rembourser",
+     "detail": "En une fois, par échéancier, ou par retenues sur tes prochaines aides (c'est ce qui se passe si tu ne fais rien)."
+    },
+    {
+     "titre": "Si c'est trop lourd",
+     "detail": "Demande une remise de dette en expliquant ta situation : la CAF peut annuler tout ou partie."
+    },
+    {
+     "titre": "Si tu n'es pas d'accord",
+     "detail": "Écris à la Commission de recours amiable avant la date limite."
+    }
+   ],
+   "pieces": [
+    "Justificatifs de revenus de la période",
+    "Une copie du courrier"
+   ],
+   "recours": "Recours amiable devant la Commission de recours amiable (CRA) de ta CAF, en général dans les 2 mois.",
+   "ou_repondre": "Mon Compte sur caf.fr, rubrique « Mes démarches », ou par courrier.",
+   "brouillon": "contestation",
+   "mots_forts": [
+    "notification d'indu",
+    "indu"
+   ],
+   "si_rien_fait": "La CAF récupère la somme en retenant une partie de tes prochaines aides, et le délai pour contester finit par expirer.",
+   "bon_a_savoir": [
+    "Les retenues sont plafonnées selon tes ressources : elles ne peuvent pas tout prendre.",
+    "Une erreur de la CAF ne t'oblige pas à te taire : tu peux contester même si tu as déjà commencé à rembourser.",
+    "Garde une copie de chaque échange écrit."
+   ],
+   "aides": [
+    "Remise de dette en cas de difficultés financières",
+    "Aide d'un travailleur social (CCAS, département)"
+   ],
+   "liens": [
+    {
+     "titre": "Mon Compte CAF",
+     "url": "https://caf.fr/allocataires/mon-compte"
+    },
+    {
+     "titre": "Trouver une maison France services",
+     "url": "https://www.france-services.gouv.fr"
+    }
+   ],
+   "exclure": []
+  },
+  {
+   "id": "caf_pieces",
+   "organisme": "caf",
+   "nom": "Demande de pièces justificatives",
+   "mots_cles": [
+    "pièces justificatives",
+    "merci de nous transmettre",
+    "nous adresser",
+    "documents suivants",
+    "sans ces documents",
+    "justificatif"
+   ],
+   "urgence": "haute",
+   "resume": "La CAF a besoin de documents pour continuer à étudier ou verser tes droits.",
+   "echeance": "Envoyer les documents demandés",
+   "actions": [
+    {
+     "titre": "Rassemble les documents",
+     "detail": "Prends exactement ceux listés dans le courrier."
+    },
+    {
+     "titre": "Dépose-les en ligne",
+     "detail": "Mon Compte sur caf.fr ou l'appli, rubrique « Envoyer un document »."
+    },
+    {
+     "titre": "Garde une preuve",
+     "detail": "Fais une capture d'écran de l'accusé de dépôt."
+    }
+   ],
+   "pieces": [],
+   "recours": null,
+   "ou_repondre": "Mon Compte sur caf.fr ou l'appli Caf – Mon Compte.",
+   "brouillon": "pieces",
+   "mots_forts": [
+    "pièces justificatives",
+    "demande de pièces"
+   ],
+   "si_rien_fait": "L'étude de ton dossier s'arrête et tes aides peuvent être suspendues jusqu'à réception des documents.",
+   "bon_a_savoir": [
+    "Une photo nette prise avec ton téléphone suffit en général.",
+    "Si un document te manque, envoie ce que tu as et explique pourquoi le reste manque."
+   ],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "Mon Compte CAF",
+     "url": "https://caf.fr/allocataires/mon-compte"
+    }
+   ],
+   "exclure": []
+  },
+  {
+   "id": "caf_droits",
+   "organisme": "caf",
+   "nom": "Notification de droits",
+   "mots_cles": [
+    "vos droits",
+    "nouveau montant",
+    "montant mensuel",
+    "à compter du",
+    "prestation",
+    "nous avons étudié",
+    "droit à"
+   ],
+   "urgence": "faible",
+   "resume": "La CAF t'informe du montant de tes aides et de ce qui change.",
+   "echeance": "Date d'effet",
+   "actions": [
+    {
+     "titre": "Vérifie les informations",
+     "detail": "Revenus, situation familiale, loyer : tout doit correspondre à ta situation réelle."
+    },
+    {
+     "titre": "Signale une erreur vite",
+     "detail": "Une erreur non signalée peut devenir un trop-perçu plus tard."
+    }
+   ],
+   "pieces": [],
+   "recours": "Si tu n'es pas d'accord, recours devant la Commission de recours amiable, en général dans les 2 mois.",
+   "ou_repondre": "Mon Compte sur caf.fr.",
+   "brouillon": null,
+   "mots_forts": [
+    "notification de droits",
+    "vos droits"
+   ],
+   "si_rien_fait": "Rien de grave : le nouveau montant s'applique. Mais une erreur non signalée peut se transformer plus tard en trop-perçu.",
+   "bon_a_savoir": [
+    "Le montant dépend surtout des ressources d'il y a un ou deux ans et de ta situation actuelle.",
+    "Tout changement (déménagement, naissance, séparation, emploi) doit être déclaré rapidement."
+   ],
+   "aides": [
+    "Simulateur d'aides sur caf.fr"
+   ],
+   "liens": [
+    {
+     "titre": "Mon Compte CAF",
+     "url": "https://caf.fr/allocataires/mon-compte"
+    }
+   ],
+   "exclure": []
+  },
+  {
+   "id": "caf_trimestrielle",
+   "organisme": "caf",
+   "nom": "Déclaration trimestrielle de ressources",
+   "mots_cles": [
+    "déclaration trimestrielle",
+    "déclarer vos ressources",
+    "trimestre",
+    "rsa",
+    "prime d'activité"
+   ],
+   "urgence": "moyenne",
+   "resume": "Tu dois déclarer tes ressources du trimestre pour continuer à toucher ton aide (RSA, prime d'activité ou AAH).",
+   "echeance": "Faire la déclaration trimestrielle",
+   "actions": [
+    {
+     "titre": "Déclare en ligne",
+     "detail": "Mon Compte sur caf.fr, rubrique « Déclarer mes ressources trimestrielles »."
+    },
+    {
+     "titre": "Prépare tes montants",
+     "detail": "Salaires nets, indemnités, pensions perçues chaque mois du trimestre."
+    }
+   ],
+   "pieces": [
+    "Bulletins de salaire du trimestre"
+   ],
+   "recours": null,
+   "ou_repondre": "Mon Compte sur caf.fr.",
+   "brouillon": null,
+   "mots_forts": [
+    "déclaration trimestrielle"
+   ],
+   "si_rien_fait": "Le versement de ton RSA, de ta prime d'activité ou de ton AAH s'arrête.",
+   "bon_a_savoir": [
+    "Déclare les montants nets réellement perçus chaque mois, même s'ils sont à zéro.",
+    "La déclaration se fait en quelques minutes dans l'appli Caf – Mon Compte."
+   ],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "Mon Compte CAF",
+     "url": "https://caf.fr/allocataires/mon-compte"
+    }
+   ],
+   "exclure": []
+  },
+  {
+   "id": "caf_controle",
+   "organisme": "caf",
+   "nom": "Contrôle CAF",
+   "mots_cles": [
+    "contrôle",
+    "contrôleur",
+    "agent assermenté",
+    "vérification de votre situation",
+    "rendez-vous"
+   ],
+   "urgence": "haute",
+   "resume": "La CAF vérifie ta situation et te demande un rendez-vous ou des documents.",
+   "echeance": "Répondre au contrôle",
+   "actions": [
+    {
+     "titre": "Réponds sans attendre",
+     "detail": "Ne pas répondre peut entraîner la suspension de tes aides."
+    },
+    {
+     "titre": "Prépare tes justificatifs",
+     "detail": "Bail, revenus, composition du foyer, relevés bancaires si demandés."
+    },
+    {
+     "titre": "Tu peux être accompagné",
+     "detail": "Par une personne de ton choix pendant l'entretien."
+    }
+   ],
+   "pieces": [],
+   "recours": "Tu pourras présenter tes observations avant toute décision.",
+   "ou_repondre": "Coordonnées indiquées sur le courrier.",
+   "brouillon": null,
+   "mots_forts": [
+    "contrôle"
+   ],
+   "si_rien_fait": "La CAF peut suspendre tes aides et calculer un trop-perçu sur la base des informations dont elle dispose.",
+   "bon_a_savoir": [
+    "Le contrôleur doit présenter sa carte professionnelle.",
+    "Tu reçois un rapport et tu peux faire des remarques avant toute décision."
+   ],
+   "aides": [
+    "Accompagnement par une association ou un travailleur social"
+   ],
+   "liens": [
+    {
+     "titre": "Mon Compte CAF",
+     "url": "https://caf.fr/allocataires/mon-compte"
+    },
+    {
+     "titre": "Trouver un point justice (aide gratuite)",
+     "url": "https://www.justice.fr"
+    }
+   ],
+   "exclure": []
+  },
+  {
+   "id": "impots_relance",
+   "organisme": "impots",
+   "nom": "Relance avec majoration",
+   "mots_cles": [
+    "relance",
+    "majoration",
+    "n'a pas été réglée",
+    "restant dû",
+    "mise en demeure de payer",
+    "10 %"
+   ],
+   "urgence": "haute",
+   "resume": "Un impôt n'a pas été payé à temps et une pénalité a été ajoutée.",
+   "echeance": "Payer ou demander un délai",
+   "actions": [
+    {
+     "titre": "Vérifie que tu n'as pas déjà payé",
+     "detail": "Regarde ton relevé bancaire et ton espace particulier sur impots.gouv.fr."
+    },
+    {
+     "titre": "Paie en ligne",
+     "detail": "impots.gouv.fr > Payer, avec la référence du courrier."
+    },
+    {
+     "titre": "Besoin de temps ?",
+     "detail": "Demande un étalement par la messagerie sécurisée avant la date limite."
+    },
+    {
+     "titre": "Demande à retirer la majoration",
+     "detail": "Si c'est ton premier retard, une remise gracieuse a souvent ses chances."
+    }
+   ],
+   "pieces": [],
+   "recours": "Demande de délai ou de remise gracieuse via la messagerie sécurisée de impots.gouv.fr.",
+   "ou_repondre": "Messagerie sécurisée de ton espace particulier sur impots.gouv.fr.",
+   "brouillon": "remise",
+   "mots_forts": [
+    "lettre de relance",
+    "majoration"
+   ],
+   "si_rien_fait": "Le Trésor public peut lancer une saisie sur ton compte bancaire ou ton salaire, avec des frais en plus.",
+   "bon_a_savoir": [
+    "La majoration de 10 % n'est pas automatique à vie : une remise gracieuse est souvent accordée pour un premier retard.",
+    "Un paiement partiel montre ta bonne foi."
+   ],
+   "aides": [
+    "Conciliateur fiscal départemental en cas de désaccord"
+   ],
+   "liens": [
+    {
+     "titre": "Espace particulier impots.gouv.fr",
+     "url": "https://www.impots.gouv.fr/accueil"
+    }
+   ],
+   "exclure": []
+  },
+  {
+   "id": "impots_avis_ir",
+   "organisme": "impots",
+   "nom": "Avis d'impôt sur le revenu",
+   "mots_cles": [
+    "avis d'impôt",
+    "impôt sur le revenu",
+    "revenu fiscal de référence",
+    "prélèvement à la source",
+    "taux de prélèvement",
+    "solde"
+   ],
+   "urgence": "faible",
+   "resume": "C'est le bilan de ton impôt sur le revenu : ce que tu dois encore, ou ce qu'on te rembourse.",
+   "echeance": "Date limite de paiement",
+   "actions": [
+    {
+     "titre": "Regarde la ligne « Reste à payer » ou « Remboursement »",
+     "detail": "Un remboursement arrive en général automatiquement sur ton compte."
+    },
+    {
+     "titre": "Garde cet avis",
+     "detail": "Il sert de justificatif de revenus (logement, CAF, crèche…)."
+    },
+    {
+     "titre": "Vérifie ton taux",
+     "detail": "Si tes revenus ont changé, ajuste-le dans « Gérer mon prélèvement à la source »."
+    }
+   ],
+   "pieces": [],
+   "recours": "Erreur ? Réclamation via la messagerie sécurisée, en général jusqu'au 31 décembre de la deuxième année suivante.",
+   "ou_repondre": "impots.gouv.fr, espace particulier.",
+   "brouillon": null,
+   "mots_forts": [
+    "avis d'impôt",
+    "impôt sur le revenu"
+   ],
+   "si_rien_fait": "S'il reste un montant à payer, il est prélevé automatiquement si tu as donné ton RIB ; sinon une majoration s'applique après la date limite.",
+   "bon_a_savoir": [
+    "Le « revenu fiscal de référence » sert à calculer beaucoup d'aides (bourses, logement social, tarifs sociaux).",
+    "Tu peux corriger ta déclaration en ligne pendant l'été qui suit."
+   ],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "Espace particulier impots.gouv.fr",
+     "url": "https://www.impots.gouv.fr/accueil"
+    }
+   ],
+   "exclure": []
+  },
+  {
+   "id": "impots_taxe_fonciere",
+   "organisme": "impots",
+   "nom": "Avis de taxe foncière ou d'habitation",
+   "mots_cles": [
+    "taxe foncière",
+    "taxe d'habitation",
+    "résidence secondaire",
+    "logements vacants",
+    "avis de taxe"
+   ],
+   "urgence": "moyenne",
+   "resume": "C'est l'avis de taxe sur ton logement, avec le montant et la date limite de paiement.",
+   "echeance": "Date limite de paiement",
+   "actions": [
+    {
+     "titre": "Paie avant la date limite",
+     "detail": "En ligne sur impots.gouv.fr ou via l'appli ; le paiement en ligne donne parfois quelques jours de plus."
+    },
+    {
+     "titre": "Pense à la mensualisation",
+     "detail": "Pour étaler les prochaines années sans y penser."
+    }
+   ],
+   "pieces": [],
+   "recours": "Erreur sur le bien ou le montant : réclamation via la messagerie sécurisée.",
+   "ou_repondre": "impots.gouv.fr.",
+   "brouillon": "delai",
+   "mots_forts": [
+    "taxe foncière",
+    "taxe d'habitation"
+   ],
+   "si_rien_fait": "Une majoration de 10 % s'ajoute après la date limite.",
+   "bon_a_savoir": [
+    "Certaines personnes âgées, handicapées ou modestes peuvent être exonérées ou bénéficier d'un dégrèvement.",
+    "La mensualisation évite les gros montants d'un coup."
+   ],
+   "aides": [
+    "Dégrèvement ou exonération selon l'âge et les revenus"
+   ],
+   "liens": [
+    {
+     "titre": "Espace particulier impots.gouv.fr",
+     "url": "https://www.impots.gouv.fr/accueil"
+    }
+   ],
+   "exclure": []
+  },
+  {
+   "id": "impots_rectification",
+   "organisme": "impots",
+   "nom": "Proposition de rectification (contrôle fiscal)",
+   "mots_cles": [
+    "proposition de rectification",
+    "rectification",
+    "contrôle fiscal",
+    "vérification de comptabilité",
+    "examen contradictoire"
+   ],
+   "urgence": "haute",
+   "resume": "L'administration fiscale propose de corriger ta déclaration et de te réclamer un supplément.",
+   "echeance": "Répondre à la proposition",
+   "actions": [
+    {
+     "titre": "Lis chaque point contesté",
+     "detail": "Le courrier détaille les montants et les motifs."
+    },
+    {
+     "titre": "Réponds par écrit avant le délai",
+     "detail": "En général 30 jours, prolongeables de 30 jours sur simple demande."
+    },
+    {
+     "titre": "Fais-toi aider",
+     "detail": "Un comptable ou un avocat fiscaliste peut t'assister ; c'est ton droit."
+    }
+   ],
+   "pieces": [
+    "Justificatifs des montants déclarés"
+   ],
+   "recours": "Observations écrites, puis recours hiérarchique et interlocuteur départemental.",
+   "ou_repondre": "Adresse indiquée sur la proposition.",
+   "brouillon": "contestation",
+   "mots_forts": [
+    "proposition de rectification"
+   ],
+   "si_rien_fait": "L'absence de réponse vaut acceptation : le redressement et les pénalités sont mis en recouvrement.",
+   "bon_a_savoir": [
+    "Tu peux demander à rencontrer le vérificateur puis son supérieur hiérarchique.",
+    "Les pénalités sont plus faibles si tu es de bonne foi."
+   ],
+   "aides": [
+    "Expert-comptable, avocat fiscaliste"
+   ],
+   "liens": [
+    {
+     "titre": "Espace particulier impots.gouv.fr",
+     "url": "https://www.impots.gouv.fr/accueil"
+    },
+    {
+     "titre": "Trouver un point justice (aide gratuite)",
+     "url": "https://www.justice.fr"
+    }
+   ],
+   "exclure": []
+  },
+  {
+   "id": "impots_saisie",
+   "organisme": "impots",
+   "nom": "Saisie administrative à tiers détenteur",
+   "mots_cles": [
+    "saisie administrative",
+    "tiers détenteur",
+    "satd",
+    "saisie sur compte",
+    "saisie sur salaire"
+   ],
+   "urgence": "haute",
+   "resume": "Le Trésor public fait saisir de l'argent sur ton compte ou ton salaire pour une dette d'impôt.",
+   "echeance": "Agir au plus vite",
+   "actions": [
+    {
+     "titre": "Contacte le service immédiatement",
+     "detail": "Le numéro est sur le courrier ; un échéancier peut faire lever la saisie."
+    },
+    {
+     "titre": "Vérifie le solde bancaire insaisissable",
+     "detail": "Ta banque doit te laisser une somme minimale sur ton compte."
+    }
+   ],
+   "pieces": [],
+   "recours": "Contestation possible dans un délai court indiqué sur l'acte.",
+   "ou_repondre": "Service des impôts indiqué sur le courrier.",
+   "brouillon": "delai",
+   "mots_forts": [
+    "saisie administrative à tiers détenteur"
+   ],
+   "si_rien_fait": "La somme est prélevée sur ton compte ou ton salaire sans autre avertissement.",
+   "bon_a_savoir": [
+    "Ta banque doit laisser sur le compte un « solde bancaire insaisissable » au moins égal au RSA pour une personne seule.",
+    "Payer ou obtenir un échéancier permet de faire lever la saisie."
+   ],
+   "aides": [
+    "Point conseil budget (gratuit)"
+   ],
+   "liens": [
+    {
+     "titre": "Espace particulier impots.gouv.fr",
+     "url": "https://www.impots.gouv.fr/accueil"
+    },
+    {
+     "titre": "Points conseil budget",
+     "url": "https://www.mesquestionsdargent.fr"
+    }
+   ],
+   "exclure": []
+  },
+  {
+   "id": "urssaf_mise_en_demeure",
+   "organisme": "urssaf",
+   "nom": "Mise en demeure",
+   "mots_cles": [
+    "mise en demeure",
+    "mettons en demeure",
+    "taxation provisoire",
+    "majorations de retard",
+    "défaut de déclaration",
+    "recouvrement forcé"
+   ],
+   "urgence": "haute",
+   "resume": "L'URSSAF te réclame des cotisations non payées ou non déclarées, avec des pénalités.",
+   "echeance": "Payer ou contester",
+   "actions": [
+    {
+     "titre": "Déclare ton chiffre d'affaires",
+     "detail": "Si c'est une taxation provisoire, déclarer le vrai montant la remplace (autoentrepreneur.urssaf.fr)."
+    },
+    {
+     "titre": "Paie ou demande un échéancier",
+     "detail": "Par la messagerie de ton espace en ligne, avant la date limite."
+    },
+    {
+     "titre": "Demande la remise des majorations",
+     "detail": "Une fois la dette réglée, surtout si c'est un premier retard."
+    },
+    {
+     "titre": "Si tu n'es pas d'accord",
+     "detail": "Saisis la Commission de recours amiable, en général dans les 2 mois."
+    }
+   ],
+   "pieces": [],
+   "recours": "Commission de recours amiable (CRA) de l'URSSAF, en général dans les 2 mois.",
+   "ou_repondre": "Messagerie de ton espace sur urssaf.fr ou autoentrepreneur.urssaf.fr.",
+   "brouillon": "delai",
+   "mots_forts": [
+    "mise en demeure"
+   ],
+   "si_rien_fait": "L'URSSAF émet une contrainte (comme un jugement) et peut faire saisir tes comptes, avec des frais de commissaire de justice.",
+   "bon_a_savoir": [
+    "Une taxation provisoire est souvent bien plus élevée que tes vraies cotisations : déclarer ton chiffre d'affaires la fait baisser.",
+    "Les majorations peuvent être réduites une fois la dette réglée."
+   ],
+   "aides": [
+    "Action sociale de l'URSSAF pour les indépendants en difficulté"
+   ],
+   "liens": [
+    {
+     "titre": "Espace micro-entrepreneur URSSAF",
+     "url": "https://www.autoentrepreneur.urssaf.fr"
+    },
+    {
+     "titre": "URSSAF",
+     "url": "https://www.urssaf.fr"
+    }
+   ],
+   "exclure": []
+  },
+  {
+   "id": "urssaf_contrainte",
+   "organisme": "urssaf",
+   "nom": "Contrainte",
+   "mots_cles": [
+    "contrainte",
+    "commissaire de justice",
+    "huissier",
+    "signification",
+    "opposition"
+   ],
+   "urgence": "haute",
+   "resume": "L'URSSAF passe au recouvrement forcé : la contrainte a la même force qu'un jugement.",
+   "echeance": "Faire opposition ou payer",
+   "actions": [
+    {
+     "titre": "Ne laisse pas passer le délai",
+     "detail": "L'opposition se fait en général dans les 15 jours, devant le pôle social du tribunal judiciaire."
+    },
+    {
+     "titre": "Contacte l'URSSAF",
+     "detail": "Un accord de paiement reste possible."
+    },
+    {
+     "titre": "Fais-toi aider",
+     "detail": "Point justice ou avocat : la procédure est courte."
+    }
+   ],
+   "pieces": [],
+   "recours": "Opposition devant le pôle social du tribunal judiciaire, dans le délai indiqué.",
+   "ou_repondre": "Tribunal indiqué sur l'acte.",
+   "brouillon": null,
+   "mots_forts": [
+    "contrainte"
+   ],
+   "si_rien_fait": "Passé le délai d'opposition, la contrainte devient définitive et des saisies peuvent suivre.",
+   "bon_a_savoir": [
+    "L'opposition doit être motivée et envoyée au tribunal indiqué sur l'acte.",
+    "Même après une contrainte, un échéancier reste négociable."
+   ],
+   "aides": [
+    "Point justice (consultation gratuite)"
+   ],
+   "liens": [
+    {
+     "titre": "Trouver un point justice (aide gratuite)",
+     "url": "https://www.justice.fr"
+    }
+   ],
+   "exclure": []
+  },
+  {
+   "id": "urssaf_appel",
+   "organisme": "urssaf",
+   "nom": "Appel de cotisations ou échéancier",
+   "mots_cles": [
+    "échéancier",
+    "appel de cotisations",
+    "cotisations provisionnelles",
+    "régularisation",
+    "prélèvement"
+   ],
+   "urgence": "moyenne",
+   "resume": "L'URSSAF t'indique les cotisations à payer et leurs dates.",
+   "echeance": "Prochaine échéance",
+   "actions": [
+    {
+     "titre": "Vérifie les montants",
+     "detail": "Ils sont calculés sur tes revenus déclarés."
+    },
+    {
+     "titre": "Revenus en baisse ?",
+     "detail": "Tu peux demander à moduler tes cotisations provisionnelles."
+    }
+   ],
+   "pieces": [],
+   "recours": null,
+   "ou_repondre": "Espace en ligne sur urssaf.fr.",
+   "brouillon": null,
+   "mots_forts": [
+    "appel de cotisations",
+    "échéancier"
+   ],
+   "si_rien_fait": "Des majorations de retard s'ajoutent, puis une mise en demeure peut suivre.",
+   "bon_a_savoir": [
+    "Les cotisations provisionnelles sont régularisées l'année suivante sur tes revenus réels."
+   ],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "URSSAF",
+     "url": "https://www.urssaf.fr"
+    }
+   ],
+   "exclure": []
+  },
+  {
+   "id": "urssaf_controle",
+   "organisme": "urssaf",
+   "nom": "Contrôle URSSAF",
+   "mots_cles": [
+    "avis de contrôle",
+    "lettre d'observations",
+    "inspecteur du recouvrement"
+   ],
+   "urgence": "haute",
+   "resume": "L'URSSAF contrôle tes déclarations.",
+   "echeance": "Répondre à la lettre d'observations",
+   "actions": [
+    {
+     "titre": "Prépare tes documents",
+     "detail": "Factures, relevés, déclarations."
+    },
+    {
+     "titre": "Réponds à la lettre d'observations",
+     "detail": "En général sous 30 jours, avant la mise en recouvrement."
+    }
+   ],
+   "pieces": [],
+   "recours": "Observations écrites puis Commission de recours amiable.",
+   "ou_repondre": "Adresse de l'inspecteur indiquée.",
+   "brouillon": "contestation",
+   "mots_forts": [
+    "avis de contrôle",
+    "lettre d'observations"
+   ],
+   "si_rien_fait": "Le redressement proposé est mis en recouvrement tel quel.",
+   "bon_a_savoir": [
+    "Tu peux être assisté par un conseil de ton choix."
+   ],
+   "aides": [
+    "Expert-comptable"
+   ],
+   "liens": [
+    {
+     "titre": "URSSAF",
+     "url": "https://www.urssaf.fr"
+    }
+   ],
+   "exclure": []
+  },
+  {
+   "id": "cpam_indu",
+   "organisme": "cpam",
+   "nom": "Notification d'indu",
+   "mots_cles": [
+    "indu",
+    "versées à tort",
+    "trop-perçu",
+    "remboursement de la somme"
+   ],
+   "urgence": "haute",
+   "resume": "L'Assurance maladie estime t'avoir versé trop d'argent et te demande de le rembourser.",
+   "echeance": "Rembourser ou contester",
+   "actions": [
+    {
+     "titre": "Vérifie la période et le motif",
+     "detail": "Indemnités journalières, remboursements, pension d'invalidité…"
+    },
+    {
+     "titre": "Choisis",
+     "detail": "Rembourser, demander un échéancier ou une remise, ou contester."
+    }
+   ],
+   "pieces": [],
+   "recours": "Commission de recours amiable de ta CPAM, en général dans les 2 mois.",
+   "ou_repondre": "Messagerie de ton compte ameli.",
+   "brouillon": "contestation",
+   "mots_forts": [
+    "notification d'indu",
+    "indu"
+   ],
+   "si_rien_fait": "La somme peut être retenue sur tes prochains remboursements ou indemnités.",
+   "bon_a_savoir": [
+    "Tu peux demander une remise totale ou partielle si ta situation est difficile."
+   ],
+   "aides": [
+    "Service social de l'Assurance maladie"
+   ],
+   "liens": [
+    {
+     "titre": "Compte ameli",
+     "url": "https://www.ameli.fr"
+    }
+   ],
+   "exclure": []
+  },
+  {
+   "id": "cpam_ij",
+   "organisme": "cpam",
+   "nom": "Arrêt de travail et indemnités journalières",
+   "mots_cles": [
+    "indemnités journalières",
+    "arrêt de travail",
+    "service médical",
+    "contrôle médical",
+    "médecin-conseil",
+    "reprise"
+   ],
+   "urgence": "haute",
+   "resume": "Ce courrier concerne ton arrêt de travail : calcul, suspension ou contrôle médical.",
+   "echeance": "Rendez-vous ou réponse demandée",
+   "actions": [
+    {
+     "titre": "Va au rendez-vous du service médical",
+     "detail": "Il est obligatoire ; sinon les indemnités peuvent être suspendues."
+    },
+    {
+     "titre": "Vérifie le calcul",
+     "detail": "Les salaires pris en compte sont indiqués."
+    }
+   ],
+   "pieces": [
+    "Attestation de salaire de l'employeur"
+   ],
+   "recours": "Décision médicale : commission médicale de recours amiable ; autre décision : CRA, en général dans les 2 mois.",
+   "ou_repondre": "Compte ameli.",
+   "brouillon": "report",
+   "mots_forts": [
+    "indemnités journalières",
+    "contrôle médical"
+   ],
+   "si_rien_fait": "Tes indemnités journalières peuvent être suspendues.",
+   "bon_a_savoir": [
+    "Respecte les heures de sortie autorisées indiquées sur ton arrêt.",
+    "Le service social de l'Assurance maladie peut t'aider en cas d'arrêt long."
+   ],
+   "aides": [
+    "Service social de l'Assurance maladie"
+   ],
+   "liens": [
+    {
+     "titre": "Compte ameli",
+     "url": "https://www.ameli.fr"
+    }
+   ],
+   "exclure": []
+  },
+  {
+   "id": "cpam_pieces",
+   "organisme": "cpam",
+   "nom": "Demande de pièces",
+   "mots_cles": [
+    "merci de nous retourner",
+    "pièces",
+    "attestation",
+    "formulaire",
+    "carte vitale",
+    "complémentaire santé solidaire"
+   ],
+   "urgence": "moyenne",
+   "resume": "L'Assurance maladie a besoin d'un document pour traiter ton dossier.",
+   "echeance": "Envoyer les documents",
+   "actions": [
+    {
+     "titre": "Envoie les documents",
+     "detail": "Depuis ton compte ameli, rubrique « Mes démarches » ou messagerie."
+    }
+   ],
+   "pieces": [],
+   "recours": null,
+   "ou_repondre": "Compte ameli.",
+   "brouillon": "pieces",
+   "mots_forts": [
+    "merci de nous retourner"
+   ],
+   "si_rien_fait": "Ton dossier reste bloqué et les remboursements ou indemnités ne sont pas versés.",
+   "bon_a_savoir": [
+    "La messagerie du compte ameli garde une trace de tes envois."
+   ],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "Compte ameli",
+     "url": "https://www.ameli.fr"
+    }
+   ],
+   "exclure": []
+  },
+  {
+   "id": "cpam_refus",
+   "organisme": "cpam",
+   "nom": "Refus de prise en charge",
+   "mots_cles": [
+    "refus",
+    "ne peut être pris en charge",
+    "rejet",
+    "avis défavorable"
+   ],
+   "urgence": "moyenne",
+   "resume": "L'Assurance maladie refuse de rembourser ou de reconnaître quelque chose.",
+   "echeance": "Dernier jour pour contester",
+   "actions": [
+    {
+     "titre": "Lis le motif",
+     "detail": "Il est obligatoire dans la décision."
+    },
+    {
+     "titre": "Conteste si tu n'es pas d'accord",
+     "detail": "Avec un certificat de ton médecin si c'est médical."
+    }
+   ],
+   "pieces": [
+    "Certificat médical si besoin"
+   ],
+   "recours": "Commission de recours amiable ou commission médicale, en général dans les 2 mois ; puis médiateur.",
+   "ou_repondre": "Compte ameli.",
+   "brouillon": "contestation",
+   "mots_forts": [
+    "refus de prise en charge"
+   ],
+   "si_rien_fait": "La décision devient définitive à la fin du délai de recours.",
+   "bon_a_savoir": [
+    "Demande l'avis écrit de ton médecin pour appuyer ta contestation."
+   ],
+   "aides": [
+    "Médiateur de la CPAM"
+   ],
+   "liens": [
+    {
+     "titre": "Compte ameli",
+     "url": "https://www.ameli.fr"
+    }
+   ],
+   "exclure": []
+  },
+  {
+   "id": "ft_convocation",
+   "organisme": "france_travail",
+   "nom": "Convocation",
+   "mots_cles": [
+    "convocation",
+    "vous êtes convoqué",
+    "rendez-vous obligatoire",
+    "entretien",
+    "présentez-vous"
+   ],
+   "urgence": "haute",
+   "resume": "France Travail te convoque à un rendez-vous obligatoire.",
+   "echeance": "Date du rendez-vous",
+   "actions": [
+    {
+     "titre": "Note la date et l'heure",
+     "detail": "Ajoute-la à ton calendrier."
+    },
+    {
+     "titre": "Empêché ?",
+     "detail": "Préviens avant, avec un justificatif ; une absence sans motif peut entraîner une radiation."
+    }
+   ],
+   "pieces": [
+    "Pièce d'identité",
+    "Documents demandés sur la convocation"
+   ],
+   "recours": null,
+   "ou_repondre": "Espace personnel sur francetravail.fr ou ton conseiller.",
+   "brouillon": "report",
+   "mots_forts": [
+    "convocation"
+   ],
+   "si_rien_fait": "Une absence sans motif valable peut entraîner une radiation et l'arrêt des allocations.",
+   "bon_a_savoir": [
+    "Arrive un peu en avance avec ta convocation et ta pièce d'identité.",
+    "Un entretien d'embauche ou un arrêt maladie justifie une absence : préviens avant."
+   ],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "Espace France Travail",
+     "url": "https://www.francetravail.fr"
+    }
+   ],
+   "exclure": []
+  },
+  {
+   "id": "ft_trop_percu",
+   "organisme": "france_travail",
+   "nom": "Trop-perçu d'allocations",
+   "mots_cles": [
+    "trop-perçu",
+    "indûment perçu",
+    "remboursement",
+    "allocations versées"
+   ],
+   "urgence": "haute",
+   "resume": "France Travail estime t'avoir versé trop d'allocations.",
+   "echeance": "Rembourser ou contester",
+   "actions": [
+    {
+     "titre": "Vérifie les périodes",
+     "detail": "Jours travaillés déclarés lors des actualisations."
+    },
+    {
+     "titre": "Rembourse, étale ou conteste",
+     "detail": "Un échéancier ou une remise peuvent être demandés."
+    }
+   ],
+   "pieces": [],
+   "recours": "Contestation écrite auprès de ton agence, puis médiateur régional.",
+   "ou_repondre": "Espace personnel sur francetravail.fr.",
+   "brouillon": "contestation",
+   "mots_forts": [
+    "trop-perçu"
+   ],
+   "si_rien_fait": "La somme est retenue sur tes allocations futures.",
+   "bon_a_savoir": [
+    "Une remise peut être accordée si tu es de bonne foi et en difficulté."
+   ],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "Espace France Travail",
+     "url": "https://www.francetravail.fr"
+    }
+   ],
+   "exclure": []
+  },
+  {
+   "id": "ft_radiation",
+   "organisme": "france_travail",
+   "nom": "Radiation ou sanction",
+   "mots_cles": [
+    "radiation",
+    "radié",
+    "suppression du revenu de remplacement",
+    "sanction",
+    "manquement"
+   ],
+   "urgence": "haute",
+   "resume": "France Travail te radie ou réduit tes allocations pour un manquement.",
+   "echeance": "Dernier jour pour contester",
+   "actions": [
+    {
+     "titre": "Lis le motif",
+     "detail": "Absence, recherche d'emploi insuffisante…"
+    },
+    {
+     "titre": "Conteste vite par écrit",
+     "detail": "Avec tes justificatifs (arrêt maladie, preuves de démarches)."
+    }
+   ],
+   "pieces": [],
+   "recours": "Recours gracieux auprès du directeur d'agence, puis médiateur régional.",
+   "ou_repondre": "Ton agence.",
+   "brouillon": "contestation",
+   "mots_forts": [
+    "radiation"
+   ],
+   "si_rien_fait": "Tu n'es plus inscrit et tes allocations s'arrêtent pour la durée indiquée.",
+   "bon_a_savoir": [
+    "Tu peux te réinscrire, mais conteste d'abord si la sanction est injustifiée."
+   ],
+   "aides": [
+    "Médiateur régional de France Travail"
+   ],
+   "liens": [
+    {
+     "titre": "Espace France Travail",
+     "url": "https://www.francetravail.fr"
+    },
+    {
+     "titre": "Médiateur France Travail",
+     "url": "https://www.francetravail.fr/candidat/vos-recours-et-litiges.html"
+    }
+   ],
+   "exclure": []
+  },
+  {
+   "id": "ft_notification",
+   "organisme": "france_travail",
+   "nom": "Notification d'allocation",
+   "mots_cles": [
+    "allocation d'aide au retour à l'emploi",
+    "are",
+    "montant journalier",
+    "durée d'indemnisation",
+    "ouverture de droits"
+   ],
+   "urgence": "faible",
+   "resume": "France Travail t'indique le montant et la durée de tes allocations chômage.",
+   "echeance": "Date de début",
+   "actions": [
+    {
+     "titre": "Vérifie le salaire de référence",
+     "detail": "Il détermine ton allocation."
+    },
+    {
+     "titre": "Actualise-toi chaque mois",
+     "detail": "Sinon les versements s'arrêtent."
+    }
+   ],
+   "pieces": [],
+   "recours": "Erreur de calcul : réclamation écrite, puis médiateur.",
+   "ou_repondre": "Espace personnel.",
+   "brouillon": null,
+   "mots_forts": [
+    "notification de droits",
+    "allocation d'aide au retour à l'emploi"
+   ],
+   "si_rien_fait": "Rien : l'allocation est versée chaque mois après ton actualisation.",
+   "bon_a_savoir": [
+    "Le montant journalier est versé pour chaque jour du mois, sous réserve d'actualisation."
+   ],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "Espace France Travail",
+     "url": "https://www.francetravail.fr"
+    }
+   ],
+   "exclure": []
+  },
+  {
+   "id": "antai_contravention",
+   "organisme": "antai",
+   "nom": "Avis de contravention",
+   "mots_cles": [
+    "avis de contravention",
+    "amende forfaitaire",
+    "minorée",
+    "radar",
+    "excès de vitesse",
+    "désignation du conducteur"
+   ],
+   "urgence": "haute",
+   "resume": "Tu as reçu une amende (radar, feu rouge…). Payer vite réduit le montant.",
+   "echeance": "Payer au tarif minoré ou contester",
+   "actions": [
+    {
+     "titre": "Tu conduisais ?",
+     "detail": "Paie sur amendes.gouv.fr (moins cher si tu paies vite)."
+    },
+    {
+     "titre": "Ce n'était pas toi ?",
+     "detail": "Désigne le conducteur ou conteste sur antai.gouv.fr ; payer vaut reconnaissance."
+    },
+    {
+     "titre": "Méfie-toi des SMS",
+     "detail": "L'ANTAI n'envoie pas de lien de paiement par SMS."
+    }
+   ],
+   "pieces": [],
+   "recours": "Contestation ou désignation sur antai.gouv.fr, en général dans les 45 jours.",
+   "ou_repondre": "antai.gouv.fr ou amendes.gouv.fr.",
+   "brouillon": null,
+   "mots_forts": [
+    "avis de contravention"
+   ],
+   "si_rien_fait": "L'amende passe au tarif normal, puis majoré, et le Trésor public peut faire une saisie.",
+   "bon_a_savoir": [
+    "Payer l'amende entraîne le retrait des points correspondants.",
+    "Un véhicule de société doit désigner son conducteur, sinon une amende plus lourde s'ajoute."
+   ],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "ANTAI (contester, désigner)",
+     "url": "https://www.antai.gouv.fr"
+    },
+    {
+     "titre": "Payer une amende (officiel)",
+     "url": "https://www.amendes.gouv.fr"
+    }
+   ],
+   "exclure": []
+  },
+  {
+   "id": "antai_majoree",
+   "organisme": "antai",
+   "nom": "Amende forfaitaire majorée",
+   "mots_cles": [
+    "majorée",
+    "amende forfaitaire majorée",
+    "trésor public"
+   ],
+   "urgence": "haute",
+   "resume": "L'amende n'a pas été payée ou contestée à temps : son montant a augmenté.",
+   "echeance": "Payer ou faire une réclamation",
+   "actions": [
+    {
+     "titre": "Paie ou réclame",
+     "detail": "Réclamation possible, en général dans les 3 mois, si tu n'as jamais reçu le premier avis."
+    }
+   ],
+   "pieces": [],
+   "recours": "Réclamation auprès de l'officier du ministère public indiqué.",
+   "ou_repondre": "antai.gouv.fr.",
+   "brouillon": null,
+   "mots_forts": [
+    "amende forfaitaire majorée"
+   ],
+   "si_rien_fait": "Le Trésor public peut prélever directement sur ton compte ou ton salaire.",
+   "bon_a_savoir": [
+    "Si tu n'as jamais reçu le premier avis (déménagement), dis-le dans ta réclamation."
+   ],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "ANTAI (contester, désigner)",
+     "url": "https://www.antai.gouv.fr"
+    },
+    {
+     "titre": "Payer une amende (officiel)",
+     "url": "https://www.amendes.gouv.fr"
+    }
+   ],
+   "exclure": []
+  },
+  {
+   "id": "antai_fps",
+   "organisme": "antai",
+   "nom": "Forfait post-stationnement",
+   "mots_cles": [
+    "forfait post-stationnement",
+    "fps",
+    "stationnement payant"
+   ],
+   "urgence": "moyenne",
+   "resume": "Tu n'as pas payé ou pas assez payé ton stationnement : la commune te facture un forfait.",
+   "echeance": "Payer ou contester",
+   "actions": [
+    {
+     "titre": "Paie si c'est justifié",
+     "detail": "Le montant dépend de la commune."
+    },
+    {
+     "titre": "Sinon, fais un RAPO",
+     "detail": "Recours administratif préalable obligatoire auprès de la commune, en général dans le mois."
+    }
+   ],
+   "pieces": [
+    "Ticket ou preuve de paiement",
+    "Carte grise"
+   ],
+   "recours": "RAPO auprès de la commune ou de son prestataire, puis tribunal du stationnement payant.",
+   "ou_repondre": "Adresse indiquée sur l'avis.",
+   "brouillon": "contestation",
+   "mots_forts": [
+    "forfait post-stationnement"
+   ],
+   "si_rien_fait": "Le forfait est majoré et transmis au Trésor public.",
+   "bon_a_savoir": [
+    "Les règles et montants dépendent de chaque commune.",
+    "Le recours préalable (RAPO) est obligatoire avant tout recours au tribunal."
+   ],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "ANTAI (contester, désigner)",
+     "url": "https://www.antai.gouv.fr"
+    }
+   ],
+   "exclure": []
+  },
+  {
+   "id": "antai_points",
+   "organisme": "antai",
+   "nom": "Retrait de points (lettre 48)",
+   "mots_cles": [
+    "lettre 48",
+    "retrait de points",
+    "solde de points",
+    "48 n",
+    "48 si",
+    "48 m",
+    "invalidation"
+   ],
+   "urgence": "moyenne",
+   "resume": "Ce courrier t'informe d'un retrait de points sur ton permis.",
+   "echeance": "Action à faire",
+   "actions": [
+    {
+     "titre": "Consulte ton solde",
+     "detail": "Sur permisdeconduire.gouv.fr."
+    },
+    {
+     "titre": "Pense au stage",
+     "detail": "Un stage de récupération rend jusqu'à 4 points ; il est obligatoire avec une lettre 48 N."
+    },
+    {
+     "titre": "Lettre 48 SI",
+     "detail": "Ton permis est invalidé : tu ne dois plus conduire."
+    }
+   ],
+   "pieces": [],
+   "recours": null,
+   "ou_repondre": "permisdeconduire.gouv.fr.",
+   "brouillon": null,
+   "mots_forts": [
+    "lettre 48",
+    "retrait de points"
+   ],
+   "si_rien_fait": "Avec une lettre 48 N, ne pas faire le stage peut entraîner la suspension du permis ; avec une 48 SI, conduire est interdit.",
+   "bon_a_savoir": [
+    "Les points reviennent automatiquement après une période sans infraction."
+   ],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "Mon solde de points",
+     "url": "https://www.permisdeconduire.gouv.fr"
+    }
+   ],
+   "exclure": []
+  },
+  {
+   "id": "ants_complement",
+   "organisme": "ants",
+   "nom": "Demande de complément",
+   "mots_cles": [
+    "complément",
+    "pièce manquante",
+    "demande incomplète",
+    "dossier incomplet"
+   ],
+   "urgence": "moyenne",
+   "resume": "L'ANTS attend un document pour finir ta démarche.",
+   "echeance": "Envoyer le complément",
+   "actions": [
+    {
+     "titre": "Envoie le document",
+     "detail": "Depuis ton espace sur ants.gouv.fr."
+    },
+    {
+     "titre": "Méfie-toi des faux sites",
+     "detail": "Seul ants.gouv.fr est officiel, et la plupart des démarches sont gratuites."
+    }
+   ],
+   "pieces": [],
+   "recours": null,
+   "ou_repondre": "ants.gouv.fr.",
+   "brouillon": null,
+   "mots_forts": [
+    "demande de complément"
+   ],
+   "si_rien_fait": "Ta demande reste bloquée puis peut être classée sans suite.",
+   "bon_a_savoir": [
+    "Attention aux sites payants qui imitent l'ANTS."
+   ],
+   "aides": [
+    "Point numérique en préfecture ou France services"
+   ],
+   "liens": [
+    {
+     "titre": "ANTS (site officiel)",
+     "url": "https://ants.gouv.fr"
+    },
+    {
+     "titre": "Trouver une maison France services",
+     "url": "https://www.france-services.gouv.fr"
+    }
+   ],
+   "exclure": []
+  },
+  {
+   "id": "ants_carte_grise",
+   "organisme": "ants",
+   "nom": "Certificat d'immatriculation",
+   "mots_cles": [
+    "certificat d'immatriculation",
+    "carte grise",
+    "cession",
+    "changement de titulaire"
+   ],
+   "urgence": "faible",
+   "resume": "Ce courrier concerne la carte grise d'un véhicule.",
+   "echeance": "Démarche à faire",
+   "actions": [
+    {
+     "titre": "Vérifie les informations",
+     "detail": "Nom, adresse, véhicule."
+    },
+    {
+     "titre": "Vente ou achat",
+     "detail": "Le vendeur déclare la cession sous 15 jours, l'acheteur fait la carte grise sous un mois."
+    }
+   ],
+   "pieces": [],
+   "recours": null,
+   "ou_repondre": "ants.gouv.fr.",
+   "brouillon": null,
+   "mots_forts": [
+    "certificat d'immatriculation"
+   ],
+   "si_rien_fait": "Une amende est possible si la carte grise n'est pas à jour.",
+   "bon_a_savoir": [
+    "Le changement d'adresse sur la carte grise est gratuit."
+   ],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "ANTS (site officiel)",
+     "url": "https://ants.gouv.fr"
+    }
+   ],
+   "exclure": []
+  },
+  {
+   "id": "retraite_releve",
+   "organisme": "retraite",
+   "nom": "Relevé de carrière ou estimation",
+   "mots_cles": [
+    "relevé de situation individuelle",
+    "estimation indicative globale",
+    "relevé de carrière",
+    "trimestres validés",
+    "vos droits à retraite"
+   ],
+   "urgence": "faible",
+   "resume": "C'est le bilan de ta carrière pour la retraite. C'est le moment de vérifier qu'il ne manque rien.",
+   "echeance": null,
+   "actions": [
+    {
+     "titre": "Vérifie chaque année",
+     "detail": "Jobs d'été, apprentissage, chômage, maladie, maternité, service militaire, étranger."
+    },
+    {
+     "titre": "Signale les oublis",
+     "detail": "Service « Corriger ma carrière » sur info-retraite.fr, avec tes justificatifs."
+    },
+    {
+     "titre": "Simule ta retraite",
+     "detail": "Le simulateur d'info-retraite.fr compare plusieurs dates de départ."
+    }
+   ],
+   "pieces": [
+    "Bulletins de salaire, attestations France Travail ou CPAM pour les périodes manquantes"
+   ],
+   "recours": null,
+   "ou_repondre": "info-retraite.fr.",
+   "brouillon": null,
+   "mots_forts": [
+    "relevé de situation individuelle",
+    "estimation indicative globale"
+   ],
+   "si_rien_fait": "Les erreurs non corrigées feront baisser ta retraite le moment venu.",
+   "bon_a_savoir": [
+    "Il n'y a pas de date limite pour faire corriger ta carrière, mais c'est plus simple tant que tu as les papiers.",
+    "Les trimestres pour enfants et les périodes de chômage sont souvent oubliés."
+   ],
+   "aides": [
+    "Entretien information retraite gratuit (dès 45 ans)"
+   ],
+   "liens": [
+    {
+     "titre": "info-retraite.fr",
+     "url": "https://www.info-retraite.fr"
+    }
+   ],
+   "exclure": []
+  },
+  {
+   "id": "retraite_notification",
+   "organisme": "retraite",
+   "nom": "Notification de retraite",
+   "mots_cles": [
+    "notification de retraite",
+    "date d'effet",
+    "montant brut",
+    "salaire annuel moyen",
+    "décote",
+    "surcote",
+    "taux"
+   ],
+   "urgence": "moyenne",
+   "resume": "La caisse t'annonce le montant de ta retraite et la date de début.",
+   "echeance": "Dernier jour pour contester",
+   "actions": [
+    {
+     "titre": "Compare avec ton relevé",
+     "detail": "Nombre de trimestres, salaire annuel moyen, taux."
+    },
+    {
+     "titre": "Conteste si c'est faux",
+     "detail": "Avant la date limite, devant la Commission de recours amiable."
+    }
+   ],
+   "pieces": [],
+   "recours": "Commission de recours amiable de la caisse, en général dans les 2 mois ; puis médiateur.",
+   "ou_repondre": "Espace personnel de la caisse.",
+   "brouillon": "contestation",
+   "mots_forts": [
+    "notification de retraite"
+   ],
+   "si_rien_fait": "La décision devient définitive après le délai de recours, même si elle contient une erreur.",
+   "bon_a_savoir": [
+    "Même après le départ, une erreur de carrière peut encore être signalée."
+   ],
+   "aides": [
+    "Médiateur de la caisse"
+   ],
+   "liens": [
+    {
+     "titre": "info-retraite.fr",
+     "url": "https://www.info-retraite.fr"
+    }
+   ],
+   "exclure": []
+  },
+  {
+   "id": "retraite_pieces",
+   "organisme": "retraite",
+   "nom": "Demande de justificatifs",
+   "mots_cles": [
+    "justificatif",
+    "certificat d'existence",
+    "pièces manquantes",
+    "merci de nous adresser"
+   ],
+   "urgence": "haute",
+   "resume": "La caisse de retraite attend un document ; sans réponse, ton dossier ou tes paiements peuvent être bloqués.",
+   "echeance": "Envoyer les documents",
+   "actions": [
+    {
+     "titre": "Envoie les documents",
+     "detail": "Depuis l'espace en ligne de la caisse ou par courrier."
+    },
+    {
+     "titre": "Garde une preuve d'envoi",
+     "detail": "Capture d'écran ou recommandé."
+    }
+   ],
+   "pieces": [],
+   "recours": null,
+   "ou_repondre": "Espace personnel de la caisse.",
+   "brouillon": "pieces",
+   "mots_forts": [
+    "certificat d'existence",
+    "demande de justificatifs"
+   ],
+   "si_rien_fait": "Le dossier est bloqué, ou les paiements de la pension sont suspendus.",
+   "bon_a_savoir": [
+    "Le certificat d'existence se fait souvent en ligne avec une photo, sur info-retraite.fr."
+   ],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "info-retraite.fr",
+     "url": "https://www.info-retraite.fr"
+    }
+   ],
+   "exclure": []
+  },
+  {
+   "id": "retraite_reversion",
+   "organisme": "retraite",
+   "nom": "Pension de réversion",
+   "mots_cles": [
+    "réversion",
+    "conjoint survivant",
+    "décès",
+    "veuf",
+    "veuve"
+   ],
+   "urgence": "moyenne",
+   "resume": "Ce courrier concerne la pension de réversion, versée après le décès d'un conjoint.",
+   "echeance": "Réponse attendue",
+   "actions": [
+    {
+     "titre": "Demande-la partout",
+     "detail": "La demande unique en ligne sur info-retraite.fr part vers toutes les caisses du défunt."
+    },
+    {
+     "titre": "Vérifie tes ressources",
+     "detail": "Le régime général fixe un plafond ; l'Agirc-Arrco n'en a pas."
+    }
+   ],
+   "pieces": [
+    "Acte de décès",
+    "Livret de famille",
+    "Avis d'imposition"
+   ],
+   "recours": "Commission de recours amiable, en général dans les 2 mois.",
+   "ou_repondre": "info-retraite.fr.",
+   "brouillon": null,
+   "mots_forts": [
+    "réversion"
+   ],
+   "si_rien_fait": "La réversion n'est jamais versée sans demande.",
+   "bon_a_savoir": [
+    "Les ex-conjoints divorcés peuvent aussi y avoir droit.",
+    "Le PACS et le concubinage n'ouvrent pas droit à la réversion."
+   ],
+   "aides": [
+    "Allocation veuvage (sous conditions d'âge et de ressources)"
+   ],
+   "liens": [
+    {
+     "titre": "info-retraite.fr",
+     "url": "https://www.info-retraite.fr"
+    }
+   ],
+   "exclure": []
+  },
+  {
+   "id": "retraite_indu",
+   "organisme": "retraite",
+   "nom": "Trop-perçu de pension",
+   "mots_cles": [
+    "trop-perçu",
+    "indu",
+    "versé à tort",
+    "récupération"
+   ],
+   "urgence": "haute",
+   "resume": "La caisse estime t'avoir versé trop de retraite.",
+   "echeance": "Rembourser ou contester",
+   "actions": [
+    {
+     "titre": "Vérifie le motif",
+     "detail": "Changement de ressources, cumul, erreur de calcul."
+    },
+    {
+     "titre": "Échéancier ou remise",
+     "detail": "Tu peux les demander si le montant est lourd."
+    }
+   ],
+   "pieces": [],
+   "recours": "Commission de recours amiable, en général dans les 2 mois.",
+   "ou_repondre": "Espace personnel de la caisse.",
+   "brouillon": "remise",
+   "mots_forts": [
+    "trop-perçu"
+   ],
+   "si_rien_fait": "La somme est retenue sur tes prochaines pensions.",
+   "bon_a_savoir": [
+    "Les retenues sur pension sont limitées."
+   ],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "info-retraite.fr",
+     "url": "https://www.info-retraite.fr"
+    }
+   ],
+   "exclure": []
+  },
+  {
+   "id": "caf_rsa_sanction",
+   "organisme": "caf",
+   "nom": "RSA : réduction ou suspension",
+   "mots_cles": [
+    "rsa",
+    "suspension",
+    "réduction",
+    "contrat d'engagement",
+    "orientation",
+    "équipe pluridisciplinaire",
+    "sanction"
+   ],
+   "mots_forts": [
+    "suspension du rsa",
+    "réduction du rsa"
+   ],
+   "exclure": [],
+   "urgence": "haute",
+   "resume": "Ton RSA va être réduit ou suspendu parce qu'une obligation n'aurait pas été respectée (rendez-vous, contrat d'engagement…).",
+   "echeance": "Dernier jour pour présenter tes observations",
+   "si_rien_fait": "La sanction s'applique et ton RSA baisse ou s'arrête.",
+   "actions": [
+    {
+     "titre": "Lis le motif",
+     "detail": "Rendez-vous manqué, contrat non signé, démarches non faites…"
+    },
+    {
+     "titre": "Réponds par écrit",
+     "detail": "Explique ta situation avec des justificatifs (maladie, garde d'enfant, transport)."
+    },
+    {
+     "titre": "Demande à être entendu",
+     "detail": "Tu peux être reçu par l'équipe pluridisciplinaire, accompagné."
+    }
+   ],
+   "pieces": [],
+   "recours": "Observations avant décision, puis recours administratif auprès du président du conseil départemental.",
+   "ou_repondre": "Adresse du Département ou de France Travail indiquée.",
+   "brouillon": "contestation",
+   "bon_a_savoir": [
+    "La sanction doit être proportionnée et précédée d'un avertissement.",
+    "Une fois la situation régularisée, le RSA reprend."
+   ],
+   "aides": [
+    "Travailleur social du Département"
+   ],
+   "liens": [
+    {
+     "titre": "Mon Compte CAF",
+     "url": "https://caf.fr/allocataires/mon-compte"
+    },
+    {
+     "titre": "Trouver un point justice (aide gratuite)",
+     "url": "https://www.justice.fr"
+    }
+   ]
+  },
+  {
+   "id": "caf_pension_alimentaire",
+   "organisme": "caf",
+   "nom": "Pension alimentaire (ARIPA)",
+   "mots_cles": [
+    "pension alimentaire",
+    "aripa",
+    "intermédiation financière",
+    "créancier",
+    "débiteur",
+    "allocation de soutien familial"
+   ],
+   "mots_forts": [
+    "aripa",
+    "intermédiation financière"
+   ],
+   "exclure": [],
+   "urgence": "moyenne",
+   "resume": "Ce courrier concerne le versement d'une pension alimentaire via la CAF (ARIPA).",
+   "echeance": "Démarche à faire",
+   "si_rien_fait": "Les versements ou le recouvrement prévus peuvent être retardés.",
+   "actions": [
+    {
+     "titre": "Vérifie le montant et la date",
+     "detail": "Ils doivent correspondre au jugement ou à l'accord."
+    },
+    {
+     "titre": "Réponds aux demandes",
+     "detail": "Justificatifs, coordonnées de l'autre parent, jugement."
+    }
+   ],
+   "pieces": [
+    "Jugement ou convention fixant la pension"
+   ],
+   "recours": null,
+   "ou_repondre": "Espace ARIPA sur pension-alimentaire.caf.fr",
+   "brouillon": null,
+   "bon_a_savoir": [
+    "En cas d'impayé, la CAF peut verser l'allocation de soutien familial (ASF) et récupérer les sommes auprès de l'autre parent."
+   ],
+   "aides": [
+    "Allocation de soutien familial"
+   ],
+   "liens": [
+    {
+     "titre": "Agence ARIPA",
+     "url": "https://www.pension-alimentaire.caf.fr"
+    }
+   ]
+  },
+  {
+   "id": "caf_changement_situation",
+   "organisme": "caf",
+   "nom": "Mise à jour de ta situation",
+   "mots_cles": [
+    "changement de situation",
+    "mettre à jour",
+    "nouvelle adresse",
+    "situation familiale",
+    "vérifier vos informations",
+    "déclarer"
+   ],
+   "mots_forts": [],
+   "exclure": [],
+   "urgence": "moyenne",
+   "resume": "La CAF te demande de confirmer ou de mettre à jour ta situation (adresse, famille, logement, emploi).",
+   "echeance": "Mettre à jour ta situation",
+   "si_rien_fait": "Tes aides peuvent être recalculées ou suspendues, et un trop-perçu peut apparaître plus tard.",
+   "actions": [
+    {
+     "titre": "Mets à jour en ligne",
+     "detail": "Mon Compte > « Déclarer un changement »."
+    },
+    {
+     "titre": "Vérifie tout",
+     "detail": "Adresse, loyer, personnes au foyer, ressources."
+    }
+   ],
+   "pieces": [],
+   "recours": null,
+   "ou_repondre": "Mon Compte sur caf.fr",
+   "brouillon": null,
+   "bon_a_savoir": [
+    "Déclarer vite évite les trop-perçus."
+   ],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "Mon Compte CAF",
+     "url": "https://caf.fr/allocataires/mon-compte"
+    }
+   ]
+  },
+  {
+   "id": "caf_fin_droits",
+   "organisme": "caf",
+   "nom": "Fin ou suspension de droits",
+   "mots_cles": [
+    "fin de droit",
+    "n'ouvre plus droit",
+    "suspendu",
+    "suspension",
+    "interruption",
+    "ne remplissez plus les conditions"
+   ],
+   "mots_forts": [
+    "fin de droit"
+   ],
+   "exclure": [],
+   "urgence": "haute",
+   "resume": "La CAF t'informe qu'une aide s'arrête ou est suspendue.",
+   "echeance": "Dernier jour pour contester",
+   "si_rien_fait": "L'aide reste arrêtée et le délai pour contester expire.",
+   "actions": [
+    {
+     "titre": "Comprends le motif",
+     "detail": "Ressources trop élevées, âge des enfants, pièce manquante…"
+    },
+    {
+     "titre": "Envoie ce qui manque",
+     "detail": "Si c'est une pièce manquante, l'aide peut reprendre."
+    },
+    {
+     "titre": "Conteste si c'est une erreur",
+     "detail": "Commission de recours amiable."
+    }
+   ],
+   "pieces": [],
+   "recours": "Commission de recours amiable, en général dans les 2 mois.",
+   "ou_repondre": "Mon Compte sur caf.fr",
+   "brouillon": "contestation",
+   "bon_a_savoir": [],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "Mon Compte CAF",
+     "url": "https://caf.fr/allocataires/mon-compte"
+    }
+   ]
+  },
+  {
+   "id": "impots_remboursement",
+   "organisme": "impots",
+   "nom": "Remboursement d'impôt",
+   "mots_cles": [
+    "remboursement",
+    "restitution",
+    "trop versé",
+    "vous sera remboursé",
+    "excédent",
+    "virement"
+   ],
+   "mots_forts": [
+    "restitution",
+    "remboursement d'impôt"
+   ],
+   "exclure": [
+    "majoration",
+    "restant dû"
+   ],
+   "urgence": "info",
+   "resume": "Les impôts te remboursent une somme : en général par virement sur ton compte.",
+   "echeance": "Date du virement",
+   "si_rien_fait": "Rien à faire : le remboursement arrive tout seul si ton RIB est à jour.",
+   "actions": [
+    {
+     "titre": "Vérifie ton RIB",
+     "detail": "Dans ton espace particulier, rubrique « Mes coordonnées bancaires »."
+    },
+    {
+     "titre": "Méfie-toi des faux mails",
+     "detail": "Les impôts ne demandent jamais ta carte bancaire pour te rembourser."
+    }
+   ],
+   "pieces": [],
+   "recours": null,
+   "ou_repondre": null,
+   "brouillon": null,
+   "bon_a_savoir": [
+    "Faux mails de remboursement d'impôt = arnaque très fréquente."
+   ],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "Espace particulier impots.gouv.fr",
+     "url": "https://www.impots.gouv.fr/accueil"
+    }
+   ]
+  },
+  {
+   "id": "impots_declaration",
+   "organisme": "impots",
+   "nom": "Déclaration à faire",
+   "mots_cles": [
+    "déclaration de revenus",
+    "déclarer vos revenus",
+    "date limite de déclaration",
+    "défaut de déclaration",
+    "mise en demeure de déclarer",
+    "déclaration automatique"
+   ],
+   "mots_forts": [
+    "mise en demeure de déclarer"
+   ],
+   "exclure": [],
+   "urgence": "haute",
+   "resume": "Les impôts te rappellent qu'une déclaration doit être faite.",
+   "echeance": "Date limite de déclaration",
+   "si_rien_fait": "Une majoration de 10 % s'applique, plus en cas de mise en demeure, et l'impôt peut être calculé d'office.",
+   "actions": [
+    {
+     "titre": "Déclare en ligne",
+     "detail": "impots.gouv.fr > « Déclarer »."
+    },
+    {
+     "titre": "Vérifie les montants préremplis",
+     "detail": "Salaires, pensions, revenus de remplacement."
+    },
+    {
+     "titre": "En retard ?",
+     "detail": "Déclare quand même au plus vite : la pénalité augmente avec le temps."
+    }
+   ],
+   "pieces": [],
+   "recours": null,
+   "ou_repondre": null,
+   "brouillon": null,
+   "bon_a_savoir": [
+    "Même sans revenus, une déclaration peut être utile pour obtenir des aides."
+   ],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "Espace particulier impots.gouv.fr",
+     "url": "https://www.impots.gouv.fr/accueil"
+    }
+   ]
+  },
+  {
+   "id": "impots_pas",
+   "organisme": "impots",
+   "nom": "Prélèvement à la source : nouveau taux",
+   "mots_cles": [
+    "prélèvement à la source",
+    "nouveau taux",
+    "taux personnalisé",
+    "taux individualisé",
+    "acompte",
+    "modulation"
+   ],
+   "mots_forts": [
+    "taux de prélèvement"
+   ],
+   "exclure": [],
+   "urgence": "faible",
+   "resume": "Ton taux de prélèvement à la source ou tes acomptes changent.",
+   "echeance": "Date d'application",
+   "si_rien_fait": "Le nouveau taux s'applique automatiquement.",
+   "actions": [
+    {
+     "titre": "Vérifie le taux",
+     "detail": "Il dépend de tes derniers revenus déclarés."
+    },
+    {
+     "titre": "Ta situation change ?",
+     "detail": "Mariage, naissance, baisse de revenus : actualise le taux en ligne."
+    }
+   ],
+   "pieces": [],
+   "recours": null,
+   "ou_repondre": "« Gérer mon prélèvement à la source » sur impots.gouv.fr",
+   "brouillon": null,
+   "bon_a_savoir": [],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "Espace particulier impots.gouv.fr",
+     "url": "https://www.impots.gouv.fr/accueil"
+    }
+   ]
+  },
+  {
+   "id": "impots_reponse_reclamation",
+   "organisme": "impots",
+   "nom": "Réponse à une réclamation",
+   "mots_cles": [
+    "dégrèvement",
+    "réclamation",
+    "décision",
+    "rejet",
+    "admission",
+    "nous avons examiné"
+   ],
+   "mots_forts": [
+    "dégrèvement"
+   ],
+   "exclure": [],
+   "urgence": "moyenne",
+   "resume": "Les impôts répondent à ta réclamation : ils l'acceptent (dégrèvement) en tout ou partie, ou la rejettent.",
+   "echeance": "Dernier jour pour contester",
+   "si_rien_fait": "En cas de rejet, la décision devient définitive à la fin du délai de recours.",
+   "actions": [
+    {
+     "titre": "Regarde la décision",
+     "detail": "Dégrèvement total, partiel ou rejet."
+    },
+    {
+     "titre": "Si rejet",
+     "detail": "Tu peux saisir le conciliateur fiscal ou le tribunal administratif (délai indiqué)."
+    }
+   ],
+   "pieces": [],
+   "recours": "Conciliateur fiscal départemental, puis tribunal administratif.",
+   "ou_repondre": null,
+   "brouillon": null,
+   "bon_a_savoir": [],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "Espace particulier impots.gouv.fr",
+     "url": "https://www.impots.gouv.fr/accueil"
+    }
+   ]
+  },
+  {
+   "id": "impots_biens",
+   "organisme": "impots",
+   "nom": "Déclaration d'occupation de logement",
+   "mots_cles": [
+    "gérer mes biens immobiliers",
+    "déclaration d'occupation",
+    "occupation",
+    "biens immobiliers",
+    "propriétaire"
+   ],
+   "mots_forts": [
+    "gérer mes biens immobiliers"
+   ],
+   "exclure": [],
+   "urgence": "moyenne",
+   "resume": "Les impôts te demandent de déclarer qui occupe ton ou tes logements.",
+   "echeance": "Date limite de déclaration",
+   "si_rien_fait": "Une amende peut être appliquée en cas d'oubli ou d'erreur.",
+   "actions": [
+    {
+     "titre": "Déclare en ligne",
+     "detail": "impots.gouv.fr > « Biens immobiliers »."
+    },
+    {
+     "titre": "Précise l'occupant",
+     "detail": "Toi, un locataire, logement vacant…"
+    }
+   ],
+   "pieces": [],
+   "recours": null,
+   "ou_repondre": null,
+   "brouillon": null,
+   "bon_a_savoir": [],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "Espace particulier impots.gouv.fr",
+     "url": "https://www.impots.gouv.fr/accueil"
+    }
+   ]
+  },
+  {
+   "id": "urssaf_regularisation",
+   "organisme": "urssaf",
+   "nom": "Régularisation annuelle des cotisations",
+   "mots_cles": [
+    "régularisation",
+    "revenus réels",
+    "cotisations définitives",
+    "ajustement"
+   ],
+   "mots_forts": [
+    "régularisation"
+   ],
+   "exclure": [],
+   "urgence": "moyenne",
+   "resume": "L'URSSAF recalcule tes cotisations sur tes revenus réels de l'année : tu dois payer un complément ou on te rembourse.",
+   "echeance": "Date de paiement",
+   "si_rien_fait": "Des majorations s'ajoutent si un complément n'est pas payé.",
+   "actions": [
+    {
+     "titre": "Vérifie le revenu retenu",
+     "detail": "Il vient de ta déclaration de revenus professionnels."
+    },
+    {
+     "titre": "Complément élevé ?",
+     "detail": "Demande un étalement."
+    }
+   ],
+   "pieces": [],
+   "recours": null,
+   "ou_repondre": null,
+   "brouillon": null,
+   "bon_a_savoir": [],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "URSSAF",
+     "url": "https://www.urssaf.fr"
+    }
+   ]
+  },
+  {
+   "id": "urssaf_particulier_employeur",
+   "organisme": "urssaf",
+   "nom": "Particulier employeur (Cesu, Pajemploi)",
+   "mots_cles": [
+    "cesu",
+    "pajemploi",
+    "particulier employeur",
+    "assistante maternelle",
+    "salarié à domicile"
+   ],
+   "mots_forts": [
+    "cesu",
+    "pajemploi"
+   ],
+   "exclure": [],
+   "urgence": "moyenne",
+   "resume": "Ce courrier concerne l'emploi d'un salarié à domicile ou d'une assistante maternelle.",
+   "echeance": "Date indiquée",
+   "si_rien_fait": "Des cotisations peuvent rester impayées et ton salarié mal déclaré.",
+   "actions": [
+    {
+     "titre": "Vérifie tes déclarations",
+     "detail": "Heures et salaires déclarés chaque mois."
+    },
+    {
+     "titre": "Avantage fiscal",
+     "detail": "Ces dépenses ouvrent souvent droit à un crédit d'impôt."
+    }
+   ],
+   "pieces": [],
+   "recours": null,
+   "ou_repondre": null,
+   "brouillon": null,
+   "bon_a_savoir": [],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "Cesu",
+     "url": "https://www.cesu.urssaf.fr"
+    },
+    {
+     "titre": "Pajemploi",
+     "url": "https://www.pajemploi.urssaf.fr"
+    }
+   ]
+  },
+  {
+   "id": "urssaf_relance_declaration",
+   "organisme": "urssaf",
+   "nom": "Rappel de déclaration de chiffre d'affaires",
+   "mots_cles": [
+    "déclaration de chiffre d'affaires",
+    "chiffre d'affaires",
+    "rappel",
+    "échéance de déclaration",
+    "micro-entrepreneur"
+   ],
+   "mots_forts": [],
+   "exclure": [
+    "mise en demeure",
+    "taxation provisoire"
+   ],
+   "urgence": "haute",
+   "resume": "L'URSSAF te rappelle de déclarer ton chiffre d'affaires, même s'il est à zéro.",
+   "echeance": "Date limite de déclaration",
+   "si_rien_fait": "Une pénalité s'applique et une taxation provisoire peut être calculée.",
+   "actions": [
+    {
+     "titre": "Déclare maintenant",
+     "detail": "autoentrepreneur.urssaf.fr, même pour 0 €."
+    },
+    {
+     "titre": "Paie les cotisations",
+     "detail": "En même temps que la déclaration."
+    }
+   ],
+   "pieces": [],
+   "recours": null,
+   "ou_repondre": null,
+   "brouillon": null,
+   "bon_a_savoir": [],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "Espace micro-entrepreneur",
+     "url": "https://www.autoentrepreneur.urssaf.fr"
+    }
+   ]
+  },
+  {
+   "id": "cpam_c2s",
+   "organisme": "cpam",
+   "nom": "Complémentaire santé solidaire",
+   "mots_cles": [
+    "complémentaire santé solidaire",
+    "c2s",
+    "renouvellement",
+    "participation financière"
+   ],
+   "mots_forts": [
+    "complémentaire santé solidaire"
+   ],
+   "exclure": [],
+   "urgence": "moyenne",
+   "resume": "Ce courrier concerne ta Complémentaire santé solidaire (mutuelle gratuite ou à petit prix).",
+   "echeance": "Date de fin de droits",
+   "si_rien_fait": "Tes droits s'arrêtent et tu paies tes soins plein tarif.",
+   "actions": [
+    {
+     "titre": "Renouvelle à temps",
+     "detail": "Demande en ligne sur ameli, environ 2 mois avant la fin."
+    },
+    {
+     "titre": "Vérifie la participation",
+     "detail": "Selon tes ressources, elle est gratuite ou à moins de 1 € par jour."
+    }
+   ],
+   "pieces": [
+    "Justificatifs de ressources du foyer"
+   ],
+   "recours": null,
+   "ou_repondre": null,
+   "brouillon": null,
+   "bon_a_savoir": [],
+   "aides": [
+    "C2S gratuite pour les bénéficiaires du RSA"
+   ],
+   "liens": [
+    {
+     "titre": "Compte ameli",
+     "url": "https://www.ameli.fr"
+    }
+   ]
+  },
+  {
+   "id": "cpam_ald",
+   "organisme": "cpam",
+   "nom": "Affection de longue durée (ALD)",
+   "mots_cles": [
+    "affection de longue durée",
+    "ald",
+    "protocole de soins",
+    "exonération du ticket modérateur"
+   ],
+   "mots_forts": [
+    "affection de longue durée"
+   ],
+   "exclure": [],
+   "urgence": "faible",
+   "resume": "Ce courrier concerne la prise en charge à 100 % de soins liés à une maladie longue.",
+   "echeance": "Date de fin de prise en charge",
+   "si_rien_fait": "À la fin de la période, la prise en charge à 100 % s'arrête si elle n'est pas renouvelée.",
+   "actions": [
+    {
+     "titre": "Note la date de fin",
+     "detail": "Ton médecin traitant doit demander le renouvellement avant."
+    },
+    {
+     "titre": "Le 100 % ne couvre pas tout",
+     "detail": "Seulement les soins liés à l'ALD."
+    }
+   ],
+   "pieces": [],
+   "recours": "Refus : commission médicale de recours amiable.",
+   "ou_repondre": null,
+   "brouillon": null,
+   "bon_a_savoir": [],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "Compte ameli",
+     "url": "https://www.ameli.fr"
+    }
+   ]
+  },
+  {
+   "id": "cpam_invalidite",
+   "organisme": "cpam",
+   "nom": "Pension d'invalidité",
+   "mots_cles": [
+    "pension d'invalidité",
+    "invalidité",
+    "catégorie",
+    "capacité de travail"
+   ],
+   "mots_forts": [
+    "pension d'invalidité"
+   ],
+   "exclure": [],
+   "urgence": "moyenne",
+   "resume": "Ce courrier concerne ta pension d'invalidité (attribution, montant, révision).",
+   "echeance": "Dernier jour pour contester",
+   "si_rien_fait": "La décision devient définitive.",
+   "actions": [
+    {
+     "titre": "Vérifie la catégorie",
+     "detail": "Elle détermine le montant."
+    },
+    {
+     "titre": "Conteste si besoin",
+     "detail": "Avec l'avis de ton médecin."
+    }
+   ],
+   "pieces": [],
+   "recours": "Décision médicale : commission médicale de recours amiable ; autre : CRA, en général dans les 2 mois.",
+   "ou_repondre": null,
+   "brouillon": null,
+   "bon_a_savoir": [],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "Compte ameli",
+     "url": "https://www.ameli.fr"
+    }
+   ]
+  },
+  {
+   "id": "cpam_at_mp",
+   "organisme": "cpam",
+   "nom": "Accident du travail ou maladie professionnelle",
+   "mots_cles": [
+    "accident du travail",
+    "maladie professionnelle",
+    "caractère professionnel",
+    "taux d'incapacité",
+    "rente",
+    "reconnaissance"
+   ],
+   "mots_forts": [
+    "accident du travail",
+    "maladie professionnelle"
+   ],
+   "exclure": [],
+   "urgence": "moyenne",
+   "resume": "L'Assurance maladie se prononce sur ton accident du travail ou ta maladie professionnelle.",
+   "echeance": "Dernier jour pour contester",
+   "si_rien_fait": "La décision devient définitive.",
+   "actions": [
+    {
+     "titre": "Vérifie la décision",
+     "detail": "Reconnaissance ou refus, taux d'incapacité."
+    },
+    {
+     "titre": "Fais-toi aider",
+     "detail": "Syndicat, association de victimes ou avocat."
+    }
+   ],
+   "pieces": [],
+   "recours": "Commission médicale ou commission de recours amiable selon la décision, délai indiqué.",
+   "ou_repondre": null,
+   "brouillon": null,
+   "bon_a_savoir": [],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "Compte ameli",
+     "url": "https://www.ameli.fr"
+    }
+   ]
+  },
+  {
+   "id": "cpam_maternite",
+   "organisme": "cpam",
+   "nom": "Congé maternité, paternité ou adoption",
+   "mots_cles": [
+    "congé maternité",
+    "congé paternité",
+    "adoption",
+    "indemnités journalières maternité",
+    "déclaration de grossesse"
+   ],
+   "mots_forts": [
+    "congé maternité",
+    "congé paternité"
+   ],
+   "exclure": [],
+   "urgence": "faible",
+   "resume": "Ce courrier concerne tes indemnités pendant un congé maternité, paternité ou d'adoption.",
+   "echeance": "Date indiquée",
+   "si_rien_fait": "Les indemnités peuvent être retardées si un document manque.",
+   "actions": [
+    {
+     "titre": "Vérifie les dates du congé",
+     "detail": ""
+    },
+    {
+     "titre": "Envoie les pièces demandées",
+     "detail": "Attestation de salaire de l'employeur notamment."
+    }
+   ],
+   "pieces": [],
+   "recours": null,
+   "ou_repondre": null,
+   "brouillon": null,
+   "bon_a_savoir": [],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "Compte ameli",
+     "url": "https://www.ameli.fr"
+    }
+   ]
+  },
+  {
+   "id": "ft_actualisation",
+   "organisme": "france_travail",
+   "nom": "Actualisation mensuelle",
+   "mots_cles": [
+    "actualisation",
+    "actualisez",
+    "déclaration de situation mensuelle",
+    "non actualisé"
+   ],
+   "mots_forts": [
+    "actualisation"
+   ],
+   "exclure": [],
+   "urgence": "haute",
+   "resume": "France Travail te rappelle de t'actualiser : c'est obligatoire chaque mois.",
+   "echeance": "Date limite d'actualisation",
+   "si_rien_fait": "Tes allocations ne sont pas versées et tu peux être désinscrit.",
+   "actions": [
+    {
+     "titre": "Actualise-toi",
+     "detail": "Espace personnel ou appli, en déclarant les heures travaillées."
+    },
+    {
+     "titre": "Oubli ?",
+     "detail": "Contacte ton agence très vite."
+    }
+   ],
+   "pieces": [],
+   "recours": null,
+   "ou_repondre": null,
+   "brouillon": null,
+   "bon_a_savoir": [],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "Espace France Travail",
+     "url": "https://www.francetravail.fr"
+    }
+   ]
+  },
+  {
+   "id": "ft_controle",
+   "organisme": "france_travail",
+   "nom": "Contrôle de la recherche d'emploi",
+   "mots_cles": [
+    "contrôle de la recherche d'emploi",
+    "recherche d'emploi",
+    "justifier vos démarches",
+    "conseiller contrôle"
+   ],
+   "mots_forts": [
+    "contrôle de la recherche d'emploi"
+   ],
+   "exclure": [],
+   "urgence": "haute",
+   "resume": "France Travail vérifie tes démarches de recherche d'emploi.",
+   "echeance": "Date limite de réponse",
+   "si_rien_fait": "Une radiation et une suppression des allocations sont possibles.",
+   "actions": [
+    {
+     "titre": "Rassemble tes preuves",
+     "detail": "Candidatures, réponses, entretiens, formations."
+    },
+    {
+     "titre": "Réponds avant la date",
+     "detail": "Par ton espace personnel."
+    }
+   ],
+   "pieces": [],
+   "recours": null,
+   "ou_repondre": null,
+   "brouillon": null,
+   "bon_a_savoir": [],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "Espace France Travail",
+     "url": "https://www.francetravail.fr"
+    }
+   ]
+  },
+  {
+   "id": "ft_fin_droits",
+   "organisme": "france_travail",
+   "nom": "Fin des allocations",
+   "mots_cles": [
+    "fin de droits",
+    "épuisement",
+    "allocation de solidarité spécifique",
+    "ass",
+    "derniers jours indemnisés"
+   ],
+   "mots_forts": [],
+   "exclure": [],
+   "urgence": "moyenne",
+   "resume": "Tes allocations chômage arrivent à leur fin.",
+   "echeance": "Date de fin",
+   "si_rien_fait": "Plus aucune allocation n'est versée après cette date.",
+   "actions": [
+    {
+     "titre": "Vérifie tes droits suivants",
+     "detail": "Allocation de solidarité spécifique (ASS) ou RSA selon ta situation."
+    },
+    {
+     "titre": "Demande le RSA ou la prime d'activité",
+     "detail": "Sur caf.fr si tu y as droit."
+    }
+   ],
+   "pieces": [],
+   "recours": null,
+   "ou_repondre": null,
+   "brouillon": null,
+   "bon_a_savoir": [],
+   "aides": [
+    "ASS",
+    "RSA",
+    "Prime d'activité"
+   ],
+   "liens": [
+    {
+     "titre": "Espace France Travail",
+     "url": "https://www.francetravail.fr"
+    },
+    {
+     "titre": "Mon Compte CAF",
+     "url": "https://caf.fr/allocataires/mon-compte"
+    }
+   ]
+  },
+  {
+   "id": "ft_pieces",
+   "organisme": "france_travail",
+   "nom": "Demande de documents",
+   "mots_cles": [
+    "pièces",
+    "documents",
+    "justificatifs",
+    "attestation employeur",
+    "merci de transmettre"
+   ],
+   "mots_forts": [],
+   "exclure": [],
+   "urgence": "moyenne",
+   "resume": "France Travail attend des documents pour traiter ton dossier.",
+   "echeance": "Date limite d'envoi",
+   "si_rien_fait": "Ton dossier est bloqué et les allocations retardées.",
+   "actions": [
+    {
+     "titre": "Envoie les documents",
+     "detail": "Depuis ton espace personnel, rubrique « Mes échanges »."
+    },
+    {
+     "titre": "Attestation employeur manquante ?",
+     "detail": "Demande-la à ton ancien employeur ; c'est obligatoire pour lui."
+    }
+   ],
+   "pieces": [],
+   "recours": null,
+   "ou_repondre": null,
+   "brouillon": "pieces",
+   "bon_a_savoir": [],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "Espace France Travail",
+     "url": "https://www.francetravail.fr"
+    }
+   ]
+  },
+  {
+   "id": "antai_rejet",
+   "organisme": "antai",
+   "nom": "Réponse à ta contestation d'amende",
+   "mots_cles": [
+    "requête en exonération",
+    "rejet",
+    "irrecevable",
+    "officier du ministère public",
+    "tribunal de police",
+    "classement"
+   ],
+   "mots_forts": [
+    "officier du ministère public"
+   ],
+   "exclure": [],
+   "urgence": "moyenne",
+   "resume": "Réponse à ta contestation : elle est acceptée (classement) ou rejetée.",
+   "echeance": "Dernier jour pour agir",
+   "si_rien_fait": "En cas de rejet, l'amende reste due et peut augmenter.",
+   "actions": [
+    {
+     "titre": "Regarde la décision",
+     "detail": "Classement sans suite = rien à payer."
+    },
+    {
+     "titre": "Rejet ?",
+     "detail": "Tu peux payer ou demander à être jugé par le tribunal de police, selon le courrier."
+    }
+   ],
+   "pieces": [],
+   "recours": null,
+   "ou_repondre": null,
+   "brouillon": null,
+   "bon_a_savoir": [],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "ANTAI",
+     "url": "https://www.antai.gouv.fr"
+    }
+   ]
+  },
+  {
+   "id": "ants_titre_disponible",
+   "organisme": "ants",
+   "nom": "Titre disponible",
+   "mots_cles": [
+    "disponible",
+    "à retirer",
+    "mairie",
+    "carte nationale d'identité",
+    "passeport",
+    "permis de conduire",
+    "est prêt"
+   ],
+   "mots_forts": [
+    "à retirer"
+   ],
+   "exclure": [],
+   "urgence": "faible",
+   "resume": "Ton titre (carte d'identité, passeport ou permis) est prêt.",
+   "echeance": "Date limite de retrait",
+   "si_rien_fait": "Un titre non retiré après plusieurs mois peut être détruit.",
+   "actions": [
+    {
+     "titre": "Va le chercher",
+     "detail": "À la mairie indiquée, avec l'ancien titre et le récépissé."
+    },
+    {
+     "titre": "Vérifie les informations",
+     "detail": "Nom, date de naissance, adresse."
+    }
+   ],
+   "pieces": [],
+   "recours": null,
+   "ou_repondre": null,
+   "brouillon": null,
+   "bon_a_savoir": [],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "ANTS (site officiel)",
+     "url": "https://ants.gouv.fr"
+    }
+   ]
+  },
+  {
+   "id": "ants_refus",
+   "organisme": "ants",
+   "nom": "Demande refusée",
+   "mots_cles": [
+    "refus",
+    "rejet",
+    "non conforme",
+    "demande rejetée",
+    "ne peut aboutir"
+   ],
+   "mots_forts": [],
+   "exclure": [],
+   "urgence": "moyenne",
+   "resume": "Ta demande de titre a été refusée.",
+   "echeance": "Dernier jour pour contester",
+   "si_rien_fait": "Il faut refaire une demande.",
+   "actions": [
+    {
+     "titre": "Lis le motif",
+     "detail": "Photo non conforme, pièce manquante…"
+    },
+    {
+     "titre": "Refais une demande corrigée",
+     "detail": "Ou conteste si le refus est injustifié."
+    }
+   ],
+   "pieces": [],
+   "recours": "Recours gracieux auprès de la préfecture, puis tribunal administratif.",
+   "ou_repondre": null,
+   "brouillon": null,
+   "bon_a_savoir": [],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "ANTS (site officiel)",
+     "url": "https://ants.gouv.fr"
+    }
+   ]
+  },
+  {
+   "id": "retraite_accuse",
+   "organisme": "retraite",
+   "nom": "Accusé de réception de ta demande",
+   "mots_cles": [
+    "accusé de réception",
+    "bien reçu votre demande",
+    "demande de retraite",
+    "en cours d'étude"
+   ],
+   "mots_forts": [],
+   "exclure": [],
+   "urgence": "info",
+   "resume": "La caisse confirme avoir reçu ta demande de retraite.",
+   "echeance": "Date de départ demandée",
+   "si_rien_fait": "Rien à faire, sauf répondre aux demandes de pièces.",
+   "actions": [
+    {
+     "titre": "Garde ce courrier",
+     "detail": "Il prouve la date de ta demande."
+    },
+    {
+     "titre": "Suis l'avancement",
+     "detail": "Dans ton compte sur info-retraite.fr."
+    }
+   ],
+   "pieces": [],
+   "recours": null,
+   "ou_repondre": null,
+   "brouillon": null,
+   "bon_a_savoir": [
+    "Si ton dossier était complet 4 mois avant la date de départ, une pension provisoire est due en cas de retard."
+   ],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "info-retraite.fr",
+     "url": "https://www.info-retraite.fr"
+    }
+   ]
+  },
+  {
+   "id": "retraite_regularisation",
+   "organisme": "retraite",
+   "nom": "Régularisation de carrière",
+   "mots_cles": [
+    "régularisation",
+    "corriger ma carrière",
+    "période",
+    "report",
+    "trimestres",
+    "demande de correction"
+   ],
+   "mots_forts": [],
+   "exclure": [],
+   "urgence": "faible",
+   "resume": "La caisse répond à ta demande de correction de carrière.",
+   "echeance": "Réponse attendue",
+   "si_rien_fait": "Les périodes non corrigées ne comptent pas pour ta retraite.",
+   "actions": [
+    {
+     "titre": "Vérifie ce qui a été ajouté",
+     "detail": "Compare avec ton relevé."
+    },
+    {
+     "titre": "Refus partiel ?",
+     "detail": "Envoie d'autres preuves ou conteste."
+    }
+   ],
+   "pieces": [],
+   "recours": "Commission de recours amiable, en général dans les 2 mois.",
+   "ou_repondre": null,
+   "brouillon": null,
+   "bon_a_savoir": [],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "info-retraite.fr",
+     "url": "https://www.info-retraite.fr"
+    }
+   ]
+  },
+  {
+   "id": "retraite_aspa",
+   "organisme": "retraite",
+   "nom": "Minimum vieillesse (ASPA)",
+   "mots_cles": [
+    "aspa",
+    "allocation de solidarité aux personnes âgées",
+    "minimum vieillesse",
+    "récupération sur succession"
+   ],
+   "mots_forts": [
+    "aspa"
+   ],
+   "exclure": [],
+   "urgence": "moyenne",
+   "resume": "Ce courrier concerne l'ASPA, qui complète les petites retraites.",
+   "echeance": "Date indiquée",
+   "si_rien_fait": "L'allocation n'est pas versée ou s'arrête.",
+   "actions": [
+    {
+     "titre": "Déclare toutes tes ressources",
+     "detail": "Le montant en dépend."
+    },
+    {
+     "titre": "Renseigne-toi sur la succession",
+     "detail": "Une partie peut être récupérée au-delà d'un seuil."
+    }
+   ],
+   "pieces": [],
+   "recours": "Commission de recours amiable, en général dans les 2 mois.",
+   "ou_repondre": null,
+   "brouillon": null,
+   "bon_a_savoir": [],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "info-retraite.fr",
+     "url": "https://www.info-retraite.fr"
+    },
+    {
+     "titre": "ASPA sur service-public.fr",
+     "url": "https://www.service-public.fr/particuliers/vosdroits/F16871"
+    }
+   ]
+  },
+  {
+   "id": "retraite_cumul",
+   "organisme": "retraite",
+   "nom": "Cumul emploi-retraite",
+   "mots_cles": [
+    "cumul emploi-retraite",
+    "reprise d'activité",
+    "activité professionnelle",
+    "déclaration de reprise"
+   ],
+   "mots_forts": [],
+   "exclure": [],
+   "urgence": "moyenne",
+   "resume": "Ce courrier concerne une reprise d'activité alors que tu es retraité.",
+   "echeance": "Déclaration à faire",
+   "si_rien_fait": "Ta pension peut être suspendue si la reprise n'est pas déclarée.",
+   "actions": [
+    {
+     "titre": "Déclare ta reprise",
+     "detail": "À chacune de tes caisses, dans le mois en général."
+    },
+    {
+     "titre": "Vérifie les règles",
+     "detail": "Cumul libre ou plafonné selon ta situation."
+    }
+   ],
+   "pieces": [],
+   "recours": null,
+   "ou_repondre": null,
+   "brouillon": null,
+   "bon_a_savoir": [],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "info-retraite.fr",
+     "url": "https://www.info-retraite.fr"
+    }
+   ]
+  },
+  {
+   "id": "retraite_complementaire",
+   "organisme": "retraite",
+   "nom": "Retraite complémentaire Agirc-Arrco",
+   "mots_cles": [
+    "agirc-arrco",
+    "points",
+    "complémentaire",
+    "coefficient",
+    "valeur du point"
+   ],
+   "mots_forts": [
+    "agirc-arrco"
+   ],
+   "exclure": [],
+   "urgence": "faible",
+   "resume": "Ce courrier concerne ta retraite complémentaire Agirc-Arrco (points, montant).",
+   "echeance": "Date indiquée",
+   "si_rien_fait": "Rien de grave, mais vérifie ton nombre de points.",
+   "actions": [
+    {
+     "titre": "Vérifie tes points",
+     "detail": "Chaque année travaillée doit en rapporter."
+    },
+    {
+     "titre": "Erreur ?",
+     "detail": "Signale-la via « Corriger ma carrière »."
+    }
+   ],
+   "pieces": [],
+   "recours": null,
+   "ou_repondre": null,
+   "brouillon": null,
+   "bon_a_savoir": [],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "Agirc-Arrco",
+     "url": "https://www.agirc-arrco.fr"
+    },
+    {
+     "titre": "info-retraite.fr",
+     "url": "https://www.info-retraite.fr"
+    }
+   ]
+  },
+  {
+   "id": "autre_commissaire",
+   "organisme": "autre",
+   "nom": "Courrier de commissaire de justice (huissier)",
+   "mots_cles": [
+    "commissaire de justice",
+    "huissier",
+    "commandement de payer",
+    "signification",
+    "exploit",
+    "saisie-attribution",
+    "acte"
+   ],
+   "mots_forts": [
+    "commissaire de justice",
+    "commandement de payer"
+   ],
+   "exclure": [],
+   "urgence": "haute",
+   "resume": "Un commissaire de justice (ex-huissier) te transmet un acte : réclamation, jugement ou saisie.",
+   "echeance": "Délai indiqué sur l'acte",
+   "si_rien_fait": "Des saisies et des frais supplémentaires peuvent suivre.",
+   "actions": [
+    {
+     "titre": "Vérifie qu'il est réel",
+     "detail": "Cherche le commissaire sur l'annuaire officiel ; ne paie jamais par un lien reçu par SMS."
+    },
+    {
+     "titre": "Lis la nature de l'acte",
+     "detail": "Commandement de payer, signification de jugement, saisie…"
+    },
+    {
+     "titre": "Contacte-le",
+     "detail": "Un échéancier est souvent possible."
+    },
+    {
+     "titre": "Fais-toi conseiller",
+     "detail": "Point justice gratuit ou avocat."
+    }
+   ],
+   "pieces": [],
+   "recours": "Selon l'acte : opposition, contestation devant le juge de l'exécution.",
+   "ou_repondre": null,
+   "brouillon": null,
+   "bon_a_savoir": [
+    "Les arnaques au faux huissier sont fréquentes."
+   ],
+   "aides": [
+    "Point justice",
+    "Aide juridictionnelle"
+   ],
+   "liens": [
+    {
+     "titre": "Vérifier un commissaire de justice",
+     "url": "https://www.commissaire-justice.fr"
+    },
+    {
+     "titre": "Trouver un point justice (aide gratuite)",
+     "url": "https://www.justice.fr"
+    }
+   ]
+  },
+  {
+   "id": "autre_injonction",
+   "organisme": "autre",
+   "nom": "Injonction de payer",
+   "mots_cles": [
+    "injonction de payer",
+    "ordonnance",
+    "opposition",
+    "tribunal judiciaire",
+    "juge"
+   ],
+   "mots_forts": [
+    "injonction de payer"
+   ],
+   "exclure": [],
+   "urgence": "haute",
+   "resume": "Un juge a ordonné que tu paies une somme, à la demande d'un créancier.",
+   "echeance": "Délai pour faire opposition",
+   "si_rien_fait": "L'ordonnance devient exécutoire et le créancier peut faire saisir tes biens.",
+   "actions": [
+    {
+     "titre": "Fais opposition si tu contestes",
+     "detail": "En général dans le mois suivant la signification, au greffe du tribunal indiqué."
+    },
+    {
+     "titre": "Sinon, négocie",
+     "detail": "Avec le créancier ou le commissaire de justice."
+    }
+   ],
+   "pieces": [],
+   "recours": "Opposition au greffe du tribunal, dans le délai indiqué.",
+   "ou_repondre": null,
+   "brouillon": null,
+   "bon_a_savoir": [],
+   "aides": [
+    "Point justice",
+    "Aide juridictionnelle"
+   ],
+   "liens": [
+    {
+     "titre": "Trouver un point justice (aide gratuite)",
+     "url": "https://www.justice.fr"
+    },
+    {
+     "titre": "Service-public.fr",
+     "url": "https://www.service-public.fr"
+    }
+   ]
+  },
+  {
+   "id": "autre_mdph",
+   "organisme": "autre",
+   "nom": "Décision MDPH (handicap)",
+   "mots_cles": [
+    "mdph",
+    "cdaph",
+    "maison départementale des personnes handicapées",
+    "rqth",
+    "aah",
+    "pch",
+    "carte mobilité inclusion",
+    "taux d'incapacité"
+   ],
+   "mots_forts": [
+    "mdph",
+    "cdaph"
+   ],
+   "exclure": [],
+   "urgence": "moyenne",
+   "resume": "La MDPH t'informe d'une décision sur tes droits liés au handicap (AAH, RQTH, PCH, carte mobilité inclusion…).",
+   "echeance": "Dernier jour pour contester",
+   "si_rien_fait": "La décision devient définitive.",
+   "actions": [
+    {
+     "titre": "Vérifie chaque droit",
+     "detail": "Accordé, refusé, durée."
+    },
+    {
+     "titre": "Note la date de fin",
+     "detail": "Le renouvellement se demande plusieurs mois avant."
+    },
+    {
+     "titre": "Conteste si besoin",
+     "detail": "Recours administratif préalable obligatoire."
+    }
+   ],
+   "pieces": [],
+   "recours": "Recours administratif préalable obligatoire (RAPO) auprès de la MDPH, en général dans les 2 mois.",
+   "ou_repondre": null,
+   "brouillon": null,
+   "bon_a_savoir": [],
+   "aides": [
+    "Associations de personnes handicapées"
+   ],
+   "liens": [
+    {
+     "titre": "Mon parcours handicap",
+     "url": "https://www.monparcourshandicap.gouv.fr"
+    }
+   ]
+  },
+  {
+   "id": "autre_prefecture",
+   "organisme": "autre",
+   "nom": "Titre de séjour (préfecture)",
+   "mots_cles": [
+    "titre de séjour",
+    "récépissé",
+    "préfecture",
+    "anef",
+    "renouvellement",
+    "étranger"
+   ],
+   "mots_forts": [
+    "titre de séjour"
+   ],
+   "exclure": [],
+   "urgence": "haute",
+   "resume": "Ce courrier concerne ton titre de séjour (rendez-vous, pièces, décision).",
+   "echeance": "Date indiquée",
+   "si_rien_fait": "Tu risques de te retrouver sans titre valable.",
+   "actions": [
+    {
+     "titre": "Respecte les délais",
+     "detail": "La demande de renouvellement se fait en général 2 à 4 mois avant l'expiration."
+    },
+    {
+     "titre": "Garde le récépissé",
+     "detail": "Il prouve que ta demande est en cours."
+    },
+    {
+     "titre": "Décision négative ?",
+     "detail": "Fais-toi aider vite : les délais de recours sont courts."
+    }
+   ],
+   "pieces": [],
+   "recours": null,
+   "ou_repondre": null,
+   "brouillon": null,
+   "bon_a_savoir": [],
+   "aides": [
+    "Associations d'aide aux étrangers",
+    "Point justice"
+   ],
+   "liens": [
+    {
+     "titre": "ANEF",
+     "url": "https://administration-etrangers-en-france.interieur.gouv.fr"
+    },
+    {
+     "titre": "Trouver un point justice (aide gratuite)",
+     "url": "https://www.justice.fr"
+    }
+   ]
+  },
+  {
+   "id": "autre_tribunal",
+   "organisme": "autre",
+   "nom": "Convocation au tribunal",
+   "mots_cles": [
+    "convocation",
+    "audience",
+    "tribunal",
+    "greffe",
+    "comparaître",
+    "citation"
+   ],
+   "mots_forts": [
+    "audience"
+   ],
+   "exclure": [],
+   "urgence": "haute",
+   "resume": "Tu es convoqué à une audience devant un tribunal.",
+   "echeance": "Date de l'audience",
+   "si_rien_fait": "Le jugement peut être rendu sans que tu sois entendu.",
+   "actions": [
+    {
+     "titre": "Note la date et le lieu",
+     "detail": ""
+    },
+    {
+     "titre": "Prépare tes documents",
+     "detail": "Contrats, échanges, preuves."
+    },
+    {
+     "titre": "Fais-toi conseiller",
+     "detail": "Point justice ; l'aide juridictionnelle peut payer un avocat."
+    }
+   ],
+   "pieces": [],
+   "recours": null,
+   "ou_repondre": null,
+   "brouillon": null,
+   "bon_a_savoir": [],
+   "aides": [
+    "Aide juridictionnelle"
+   ],
+   "liens": [
+    {
+     "titre": "Trouver un point justice (aide gratuite)",
+     "url": "https://www.justice.fr"
+    }
+   ]
+  },
+  {
+   "id": "autre_crous",
+   "organisme": "autre",
+   "nom": "Bourse étudiante (Crous)",
+   "mots_cles": [
+    "crous",
+    "bourse sur critères sociaux",
+    "dossier social étudiant",
+    "dse",
+    "échelon"
+   ],
+   "mots_forts": [
+    "crous"
+   ],
+   "exclure": [],
+   "urgence": "moyenne",
+   "resume": "Ce courrier concerne ta bourse étudiante ou ton logement Crous.",
+   "echeance": "Date indiquée",
+   "si_rien_fait": "Le versement de la bourse peut être bloqué.",
+   "actions": [
+    {
+     "titre": "Vérifie ton échelon",
+     "detail": "Il dépend des revenus de tes parents."
+    },
+    {
+     "titre": "Envoie les pièces",
+     "detail": "Sur messervices.etudiant.gouv.fr."
+    }
+   ],
+   "pieces": [],
+   "recours": "Recours gracieux auprès du Crous.",
+   "ou_repondre": null,
+   "brouillon": null,
+   "bon_a_savoir": [],
+   "aides": [],
+   "liens": [
+    {
+     "titre": "Mes services étudiant",
+     "url": "https://www.messervices.etudiant.gouv.fr"
+    }
+   ]
+  }
+ ]
+}

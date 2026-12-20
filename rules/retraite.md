@@ -1,0 +1,11 @@
+Retraite (Assurance retraite/Carsat/CNAV, Agirc-Arrco, MSA, SRE, CNRACL, Ircantec, CNAVPL…) :
+- Un seul site pour tout : info-retraite.fr (compte retraite, relevé de carrière, simulateur, demande unique de retraite, demande unique de réversion, « Corriger ma carrière »). Le 3960 pour l'Assurance retraite.
+- Âge et durée requise : dépendent de l'année de naissance et ont changé plusieurs fois récemment. Ne cite jamais un âge ou un nombre de trimestres qui n'est pas écrit sur le courrier ; renvoie vers le simulateur.
+- Relevé de situation individuelle, estimation indicative globale (envoyée automatiquement à partir de 55 ans) : faire vérifier chaque année ; périodes souvent oubliées = jobs d'été, apprentissage, chômage indemnisé, maladie, maternité, service militaire, étranger, trimestres pour enfants, AVPF. Correction via « Corriger ma carrière » avec justificatifs ; pas de date limite.
+- Demande de retraite : jamais automatique, à faire 4 à 6 mois avant la date souhaitée. Chaque caisse peut demander des pièces : répondre vite. Garantie de versement : si le dossier complet a été déposé 4 mois avant la date de départ et n'est pas traité, une pension provisoire est due par l'Assurance retraite.
+- Notification de retraite : vérifier trimestres, salaire annuel moyen, taux, décote/surcote, date d'effet. Contestation devant la Commission de recours amiable (CRA) de la caisse, en général dans les 2 mois, puis médiateur, puis pôle social du tribunal judiciaire.
+- Réversion : à demander (demande unique en ligne) ; ex-conjoints divorcés au prorata ; régime général sous conditions d'âge et de ressources ; Agirc-Arrco sans condition de ressources mais supprimée en cas de remariage ; pas pour PACS ou concubinage. Révision possible si les ressources changent.
+- ASPA (minimum vieillesse) : sous conditions de ressources, à demander à la caisse ; récupérable sur succession au-delà d'un seuil.
+- Trop-perçu de pension : demander un échéancier ou une remise, ou contester devant la CRA.
+- Certificat d'existence (retraités à l'étranger) et demande de justificatifs : sans réponse, les paiements sont suspendus. Urgence haute.
+- Fiscalité : la pension apparaît sur la déclaration de revenus ; une attestation fiscale est disponible dans l'espace de chaque caisse.

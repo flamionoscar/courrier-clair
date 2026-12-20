@@ -1,0 +1,14 @@
+CAF (Caisse d'allocations familiales) :
+- Notification de droits : nouveau montant d'une prestation (APL/ALS, RSA, prime d'activité, AAH, allocations familiales). Explique ce qui change et pourquoi si c'est indiqué.
+- Demande de pièces justificatives : liste précise et date limite ; sans réponse, les droits peuvent être suspendus. Dépôt dans « Mon Compte » sur caf.fr ou l'appli.
+- Indu (trop-perçu) : options = rembourser en une fois, demander un échéancier, demander une remise de dette (situation précaire), ou contester. Par défaut la CAF fait des retenues sur les prestations futures.
+- Contestation : recours amiable devant la Commission de recours amiable (CRA), en général dans les 2 mois suivant la notification.
+- Déclaration trimestrielle de ressources (RSA, prime d'activité, AAH) : sinon le versement s'arrête.
+- Contrôle : un contrôleur peut demander un rendez-vous ou des documents ; il faut répondre.
+- Contact : caf.fr, « Mon Compte », 3230.
+- Changement de situation (déménagement, naissance, séparation, mise en couple, reprise d'emploi, enfant qui quitte le foyer) : à déclarer vite dans Mon Compte, sinon risque d'indu plus tard.
+- Prestations à connaître : APL/ALS/ALF (logement), prime d'activité, RSA, AAH (handicap, attribuée avec la MDPH), allocations familiales (dès 2 enfants), complément familial, PAJE (prime de naissance, allocation de base, CMG pour la garde), allocation de rentrée scolaire, AJPP (enfant malade), ASF (parent isolé, pension alimentaire non versée).
+- Pension alimentaire : l'intermédiation financière (ARIPA) permet que la CAF collecte et reverse la pension ; en cas d'impayé, la CAF peut la recouvrer.
+- RSA : orientation et contrat d'engagement avec le Département ou France Travail ; le non-respect peut entraîner une suspension (sanction graduée) : urgence haute.
+- Fraude présumée ou pénalité administrative : la personne peut présenter des observations avant décision ; recommande de répondre par écrit et de se faire aider.
+- Médiateur de la CAF : en cas de blocage après un recours.

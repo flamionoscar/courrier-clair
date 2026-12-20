@@ -1,0 +1,15 @@
+Impôts (DGFiP) :
+- Avis d'impôt sur le revenu : montant à payer ou remboursement, date limite, taux de prélèvement à la source. L'avis sert aussi de justificatif de revenus.
+- Taxe foncière, taxe d'habitation (résidences secondaires), taxe sur les logements vacants : date limite et moyens de paiement.
+- Relance ou majoration : en général 10 % en cas de retard ; on peut demander des délais ou une remise gracieuse de la majoration.
+- Mise en demeure, saisie administrative à tiers détenteur (SATD) : urgence haute.
+- Proposition de rectification (contrôle fiscal) : 30 jours pour répondre, prolongeables de 30 jours sur demande ; possibilité de se faire assister.
+- Réclamation : messagerie sécurisée de l'espace particulier sur impots.gouv.fr, ou courrier au service des impôts.
+- Contact : 0 809 401 401.
+- Déclaration de revenus : en ligne au printemps ; déclaration automatique possible si rien ne change. Une erreur se corrige en ligne pendant l'été (service de correction), puis par réclamation.
+- Prélèvement à la source : taux personnalisé, individualisé ou neutre ; modifiable dans « Gérer mon prélèvement à la source » en cas de changement de revenus ou de situation familiale.
+- Crédits et réductions d'impôt fréquents : emploi à domicile, garde d'enfant de moins de 6 ans, dons, frais de scolarité ; l'avance de janvier est régularisée à l'été.
+- Biens immobiliers : déclaration d'occupation « Gérer mes biens immobiliers » obligatoire ; amende en cas d'oubli.
+- Délais de réclamation : en général jusqu'au 31 décembre de la deuxième année suivant la mise en recouvrement ; la réclamation ne suspend pas le paiement, sauf demande de sursis de paiement.
+- Difficultés de paiement : délais, remise gracieuse ; le conciliateur fiscal départemental, puis le médiateur des ministères économiques et financiers.
+- Arnaque fréquente : faux mails « remboursement d'impôt » demandant une carte bancaire. Les impôts ne demandent jamais de coordonnées bancaires par mail ou SMS.
